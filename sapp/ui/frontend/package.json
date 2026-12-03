@@ -16,7 +16,7 @@
     "codemirror": "^5.57.0",
     "eslint": "^9.26.0",
     "flow-bin": "^0.133.0",
-    "graphql": "^15.3.0",
+    "graphql": "^17.1.0",
     "jest": "^24.9.0",
     "jest-css-modules-transform": "^4.4.2",
     "jest-environment-jsdom-fourteen": "^1.0.1",

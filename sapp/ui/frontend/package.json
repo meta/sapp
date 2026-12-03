@@ -17,7 +17,7 @@
     "eslint": "^9.26.0",
     "flow-bin": "^0.133.0",
     "graphql": "^15.3.0",
-    "jest": "^24.9.0",
+    "jest": "^30.5.2",
     "jest-css-modules-transform": "^4.4.2",
     "jest-environment-jsdom-fourteen": "^1.0.1",
     "jest-watch-typeahead": "^0.4.2",

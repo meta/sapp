@@ -20,7 +20,7 @@
     "jest": "^24.9.0",
     "jest-css-modules-transform": "^4.4.2",
     "jest-environment-jsdom-fourteen": "^1.0.1",
-    "jest-watch-typeahead": "^0.4.2",
+    "jest-watch-typeahead": "^3.0.1",
     "react": "^16.13.1",
     "react-app-polyfill": "^3.0.0",
     "react-codemirror2": "^7.2.1",

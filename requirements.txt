@@ -17,5 +17,5 @@ traitlets>=5.2.2.post1,<6
 typing-extensions>=4.2.0,<5
 xxhash>=3.0.0,<4
 zstandard>=0.17.0
-Werkzeug>=2.3.7
+Werkzeug>=3.1.9
 psutil

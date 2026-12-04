@@ -6,7 +6,7 @@ Flask-GraphQL>=2.0.1
 google-re2>=1.1
 graphene<3.0
 graphene-sqlalchemy>=2.3.0,<3
-ipython<8.4.0
+ipython<9.20.0
 munch>=2.5.0
 ordered-set>=4.1.0
 prompt-toolkit>=3.0.29

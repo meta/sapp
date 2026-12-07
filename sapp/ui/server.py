@@ -4,13 +4,15 @@
 # LICENSE file in the root directory of this source tree.
 
 
+import hmac
 import logging
 import os
+import re
 from threading import get_ident
 from typing import Optional
 
 import sqlalchemy
-from flask import Flask, send_from_directory
+from flask import Flask, request, send_from_directory
 from flask.wrappers import Response
 from flask_cors import CORS
 from flask_graphql import GraphQLView
@@ -33,6 +35,57 @@ application = Flask(
 )
 
 session: Optional[Session] = None
+
+# Only accept local Host values (with an optional port) to blunt DNS rebinding.
+LOCAL_HOST_HEADER: str = r"(?:localhost|127\.0\.0\.1|\[::1\])(?::[0-9]+)?"
+LOCAL_HOSTNAMES = {"localhost", "127.0.0.1", "::1"}
+
+
+def bind_host() -> str:
+    """Address the server listens on. SAPP_SERVER_HOST overrides the default
+    localhost bind for hosted deployments (put auth in front when you do:
+    set SAPP_AUTH_TOKEN)."""
+    host = (os.environ.get("SAPP_SERVER_HOST") or "localhost").strip()
+    if host.startswith("[") and host.endswith("]"):
+        host = host[1:-1]
+    return host or "localhost"
+
+
+def _is_loopback(host: str) -> bool:
+    normalized = host.strip().lower()
+    if normalized.startswith("[") and normalized.endswith("]"):
+        normalized = normalized[1:-1]
+    return normalized in LOCAL_HOSTNAMES
+
+
+@application.before_request
+def _enforce_auth_and_host() -> Optional[Response]:
+    # Optional bearer auth: when SAPP_AUTH_TOKEN is set, every request must
+    # carry it. Comparison is constant-time. Unset means open (previous
+    # behavior, fine for a localhost-only tool). In --debug mode, allow CORS
+    # preflight OPTIONS requests through (browsers omit Authorization on
+    # preflight); the Host check below still applies.
+    token = os.environ.get("SAPP_AUTH_TOKEN")
+    if token and not (application.debug and request.method == "OPTIONS"):
+        authorization = request.headers.get("Authorization", "")
+        if (
+            not authorization.isascii()
+            or not token.isascii()
+            or not hmac.compare_digest(authorization, f"Bearer {token}")
+        ):
+            return Response("Unauthorized", status=401)
+    if _is_loopback(bind_host()):
+        raw_host = request.headers.get("Host", "")
+        if not re.fullmatch(LOCAL_HOST_HEADER, raw_host, re.IGNORECASE | re.ASCII):
+            LOG.warning("Rejected request with non-local Host header: %r", raw_host)
+            return Response("Bad Host header", status=403)
+    return None
+
+
+@application.after_request
+def _security_headers(response: Response) -> Response:
+    response.headers["X-Content-Type-Options"] = "nosniff"
+    return response
 
 
 @application.teardown_request
@@ -121,4 +174,9 @@ def start_server(
                 }
             },
         )
-    application.run(debug=debug, host="localhost", port=default_backend_port)
+    host = bind_host()
+    LOG.info(
+        f"SAPP UI on http://{host}:{default_backend_port} "
+        f"(auth: {'token' if os.environ.get('SAPP_AUTH_TOKEN') else 'off'})"
+    )
+    application.run(debug=debug, host=host, port=default_backend_port)

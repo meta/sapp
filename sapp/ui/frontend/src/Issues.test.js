@@ -125,10 +125,8 @@ test("Renders issues and filters", async () => {
   );
 
   // Mocked provider hasn't populated the results yet. Use it to test loading
+  expect(component.root.findAllByType(IssueSkeleton)).toHaveLength(1);
   let tree = component.toJSON();
-  expect(tree[1].children.join('')).toContain(
-    TestRenderer.create(<IssueSkeleton/>)
-  );
   expect(tree).toMatchSnapshot();
 
   /**

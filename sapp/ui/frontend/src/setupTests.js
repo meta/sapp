@@ -12,3 +12,11 @@
 // expect(element).toHaveTextContent(/react/i)
 // learn more: https://github.com/testing-library/jest-dom
 import '@testing-library/jest-dom/extend-expect';
+
+// CodeMirror measures text ranges, but jsdom does not perform layout.
+if (!Range.prototype.getBoundingClientRect) {
+  Range.prototype.getBoundingClientRect = () => new DOMRect();
+}
+if (!Range.prototype.getClientRects) {
+  Range.prototype.getClientRects = () => [];
+}

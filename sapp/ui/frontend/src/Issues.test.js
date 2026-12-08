@@ -8,14 +8,12 @@
  * @flow
  */
 
-import React from 'react';
+import React, {act} from 'react';
 import TestRenderer from 'react-test-renderer';
 import { MockedProvider } from '@apollo/client/testing';
 import Issues, { IssueQuery } from './Issues';
 import { Issue, IssueSkeleton } from './Issue';
 import FilterControls, { filtersQuery } from './Filter';
-
-const {act} = TestRenderer;
 
 test("Renders issues and filters", async () => {
   // Mock window.matchMedia
@@ -118,13 +116,16 @@ test("Renders issues and filters", async () => {
     },
   };
 
-  const component = TestRenderer.create(
-    <MockedProvider mocks={mocks}>
-      <Issues match={match}/>
-    </MockedProvider>
-  );
+  let component;
+  act(() => {
+    component = TestRenderer.create(
+      <MockedProvider mocks={mocks}>
+        <Issues match={match}/>
+      </MockedProvider>
+    );
+  });
 
-  // Mocked provider hasn't populated the results yet. Use it to test loading
+  // Mocked provider hasn't populated the results yet. Use it to test loading.
   expect(component.root.findAllByType(IssueSkeleton)).toHaveLength(1);
   let tree = component.toJSON();
   expect(tree).toMatchSnapshot();

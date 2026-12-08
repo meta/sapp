@@ -8,14 +8,12 @@
  * @flow
  */
 
-import React from 'react';
+import React, {act} from 'react';
 import TestRenderer from 'react-test-renderer';
 import { MockedProvider } from '@apollo/client/testing';
 import { Trace, IssueQuery, InitialTraceFramesQuery } from './Traces'
 import { Issue } from './Issue';
 import { SourceQuery } from './Source';
-
-const {act} = TestRenderer;
 
 test("Renders traces", async () => {
   // Mock window.matchMedia
@@ -168,11 +166,14 @@ test("Renders traces", async () => {
     },
   };
 
-  const component = TestRenderer.create(
-    <MockedProvider mocks={mocks}>
-      <Trace match={match}/>
-    </MockedProvider>
-  );
+  let component;
+  act(() => {
+    component = TestRenderer.create(
+      <MockedProvider mocks={mocks}>
+        <Trace match={match}/>
+      </MockedProvider>
+    );
+  });
 
   // Mocked provider hasn't populated the results yet. Use it to test loading
   let tree = component.toJSON();

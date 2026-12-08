@@ -20,3 +20,6 @@ if (!Range.prototype.getBoundingClientRect) {
 if (!Range.prototype.getClientRects) {
   Range.prototype.getClientRects = () => [];
 }
+
+// These tests use React's act() to flush updates from Apollo mocks.
+global.IS_REACT_ACT_ENVIRONMENT = true;

@@ -8,7 +8,8 @@
  */
 
 import React from 'react';
-import ReactDOM from 'react-dom';
+import {createRoot} from 'react-dom/client';
+import '@ant-design/v5-patch-for-react-19';
 import {Layout} from 'antd';
 import './index.css';
 import Issues from './Issues';
@@ -117,6 +118,6 @@ const routing = (
   </ApolloProvider>
 );
 
-ReactDOM.render(routing, document.getElementById('root'));
+createRoot(document.getElementById('root')).render(routing);
 
 serviceWorker.unregister();

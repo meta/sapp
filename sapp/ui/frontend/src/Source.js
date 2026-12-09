@@ -11,7 +11,8 @@
 import React from 'react';
 import {Alert, Button, Tooltip, Typography} from 'antd';
 import {EditOutlined, SelectOutlined, LoadingOutlined} from '@ant-design/icons';
-import {useQuery, gql} from '@apollo/client';
+import {gql} from '@apollo/client';
+import {useQuery} from '@apollo/client/react';
 import {Controlled as CodeMirror} from 'react-codemirror2';
 import {Documentation} from './Documentation';
 

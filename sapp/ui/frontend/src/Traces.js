@@ -31,7 +31,8 @@ import {
   VerticalAlignBottomOutlined,
   VerticalAlignTopOutlined,
 } from '@ant-design/icons';
-import {useQuery, gql} from '@apollo/client';
+import {gql} from '@apollo/client';
+import {useQuery} from '@apollo/client/react';
 import Source from './Source.js';
 import {Issue, IssueSkeleton} from './Issue.js';
 import {HumanReadable, HumanReadablePort} from './HumanReadable';

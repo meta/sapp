@@ -9,7 +9,8 @@
  */
 
 import React, { useEffect, useState } from 'react';
-import { useQuery, gql } from '@apollo/client';
+import {gql} from '@apollo/client';
+import {useQuery} from '@apollo/client/react';
 import { Button, Layout, Modal, Breadcrumb } from 'antd';
 import FilterControls, { loadFilter, filterToVariables } from './Filter';
 import { Issue, IssueSkeleton } from './Issue.js';

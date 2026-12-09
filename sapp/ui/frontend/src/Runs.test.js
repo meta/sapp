@@ -10,7 +10,7 @@
 
 import React, {act} from 'react';
 import TestRenderer from 'react-test-renderer';
-import { MockedProvider } from '@apollo/client/testing';
+import { MockedProvider } from '@apollo/client/testing/react';
 import Runs, {RunsQuery} from './Runs';
 
 test("Renders runs", async () => {
@@ -47,7 +47,7 @@ test("Renders runs", async () => {
   let component;
   act(() => {
     component = TestRenderer.create(
-      <MockedProvider mocks={[mock]}>
+      <MockedProvider mocks={[mock]} mockLinkDefaultOptions={{delay: 0}}>
         <Runs/>
       </MockedProvider>
     );

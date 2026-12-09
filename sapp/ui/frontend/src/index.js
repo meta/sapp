@@ -7,7 +7,7 @@
  * @format
  */
 
-import React from 'react';
+import React, {useEffect} from 'react';
 import {createRoot} from 'react-dom/client';
 import '@ant-design/v5-patch-for-react-19';
 import {Layout} from 'antd';
@@ -17,9 +17,9 @@ import Traces from './Traces';
 import Runs from './Runs';
 import * as serviceWorker from './serviceWorker';
 import {Route, BrowserRouter as Router} from 'react-router-dom';
-import {ApolloClient, InMemoryCache, ApolloProvider} from '@apollo/client';
+import {ApolloClient, HttpLink, InMemoryCache, gql} from '@apollo/client';
+import {ApolloProvider, useQuery} from '@apollo/client/react';
 import {FireFilled} from '@ant-design/icons';
-import {useQuery, gql} from '@apollo/client';
 import {Card, Modal, Typography} from 'antd';
 import {LoadingOutlined} from '@ant-design/icons';
 
@@ -33,45 +33,54 @@ if (process.env.NODE_ENV === "development") {
   console.log("Using local server at", uri);
 }
 const client = new ApolloClient({
-  uri: uri,
+  link: new HttpLink({uri}),
   cache: new InMemoryCache(),
+  // Apollo 4 defaults to reporting loading again during refetch and pagination.
+  defaultOptions: {
+    watchQuery: {notifyOnNetworkStatusChange: false},
+  },
 });
 
-function IssuesForLatestRun(): React$Node {
-  const RunsQuery = gql`
-    query Run {
-      runs {
-        edges {
-          node {
-            run_id
-            date
-          }
+const LatestRunQuery = gql`
+  query Run {
+    runs {
+      edges {
+        node {
+          run_id
+          date
         }
       }
     }
-  `;
-
-  const {loading, error} = useQuery(RunsQuery, {
-    onCompleted: data => {
-      var run_id = -1;
-      data.runs.edges.forEach(edge => {
-        if (edge.node.run_id > run_id) {
-          run_id = edge.node.run_id;
-        }
-      });
-      if (run_id === -1) {
-        Modal.error({
-          title: 'Unable to load run data',
-          content: 'No completed run found',
-        });
-      }
-      window.location = `/run/${run_id}`;
-    },
-  });
-
-  if (error) {
-    Modal.error({title: 'Unable to load run data', content: error.toString()});
   }
+`;
+
+function IssuesForLatestRun(): React$Node {
+  const {data, loading, error} = useQuery(LatestRunQuery);
+
+  useEffect(() => {
+    if (error) {
+      Modal.error({title: 'Unable to load run data', content: error.toString()});
+      return;
+    }
+    if (loading || !data) {
+      return;
+    }
+
+    let run_id = -1;
+    data.runs.edges.forEach(edge => {
+      if (edge.node.run_id > run_id) {
+        run_id = edge.node.run_id;
+      }
+    });
+    if (run_id === -1) {
+      Modal.error({
+        title: 'Unable to load run data',
+        content: 'No completed run found',
+      });
+      return;
+    }
+    window.location = `/run/${run_id}`;
+  }, [data, loading, error]);
 
   if (loading) {
     return (

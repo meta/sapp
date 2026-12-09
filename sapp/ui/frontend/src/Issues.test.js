@@ -10,7 +10,7 @@
 
 import React, {act} from 'react';
 import TestRenderer from 'react-test-renderer';
-import { MockedProvider } from '@apollo/client/testing';
+import { MockedProvider } from '@apollo/client/testing/react';
 import Issues, { IssueQuery } from './Issues';
 import { Issue, IssueSkeleton } from './Issue';
 import FilterControls, { filtersQuery } from './Filter';
@@ -119,7 +119,7 @@ test("Renders issues and filters", async () => {
   let component;
   act(() => {
     component = TestRenderer.create(
-      <MockedProvider mocks={mocks}>
+      <MockedProvider mocks={mocks} mockLinkDefaultOptions={{delay: 0}}>
         <Issues match={match}/>
       </MockedProvider>
     );

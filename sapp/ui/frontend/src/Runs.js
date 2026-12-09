@@ -9,7 +9,8 @@
  */
 
 import React, {useState} from 'react';
-import {useQuery, useMutation, gql} from '@apollo/client';
+import {gql} from '@apollo/client';
+import {useQuery, useMutation} from '@apollo/client/react';
 import {Breadcrumb, Card, Col, Modal, Row, Typography} from 'antd';
 import {DeleteOutlined, LoadingOutlined, SyncOutlined} from '@ant-design/icons';
 import {clearFilter} from './Filter';

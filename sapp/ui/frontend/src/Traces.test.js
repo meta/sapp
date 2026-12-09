@@ -10,7 +10,7 @@
 
 import React, {act} from 'react';
 import TestRenderer from 'react-test-renderer';
-import { MockedProvider } from '@apollo/client/testing';
+import { MockedProvider } from '@apollo/client/testing/react';
 import { Trace, IssueQuery, InitialTraceFramesQuery } from './Traces'
 import { Issue } from './Issue';
 import { SourceQuery } from './Source';
@@ -169,7 +169,7 @@ test("Renders traces", async () => {
   let component;
   act(() => {
     component = TestRenderer.create(
-      <MockedProvider mocks={mocks}>
+      <MockedProvider mocks={mocks} mockLinkDefaultOptions={{delay: 0}}>
         <Trace match={match}/>
       </MockedProvider>
     );

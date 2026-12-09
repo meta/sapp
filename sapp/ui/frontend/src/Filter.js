@@ -9,7 +9,8 @@
  */
 
 import React, {useState, useEffect} from 'react';
-import {useQuery, useMutation, gql} from '@apollo/client';
+import {gql} from '@apollo/client';
+import {useQuery, useMutation} from '@apollo/client/react';
 import {
   Alert,
   AutoComplete,

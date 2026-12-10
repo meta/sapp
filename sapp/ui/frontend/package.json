@@ -131,7 +131,7 @@
     "qs": "^6.16.1"
   },
   "devDependencies": {
-    "@babel/preset-flow": "^7.27.1",
+    "@babel/preset-flow": "^8.1.5",
     "eslint-plugin-react": "^7.37.5",
     "globals": "^17.3.0"
   }

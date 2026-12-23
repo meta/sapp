@@ -7,7 +7,7 @@ google-re2==1.1.20251105; python_version < "3.11"
 google-re2>=1.1.20261208; python_version >= "3.11"
 graphene<4.0
 graphene-sqlalchemy>=2.3.0,<3
-ipython<8.4.0
+ipython<9.20.0
 munch>=4.0.0
 ordered-set>=4.1.0
 prompt-toolkit>=3.0.53

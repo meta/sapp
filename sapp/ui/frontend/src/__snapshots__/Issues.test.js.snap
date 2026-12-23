@@ -3,7 +3,12 @@
 exports[`Renders issues and filters 1`] = `
 Array [
   <nav
-    className="ant-breadcrumb css-dev-only-do-not-override-mncuj7"
+    className="ant-breadcrumb css-dev-only-do-not-override-1rwa7y7 css-var-root"
+    ref={
+      Object {
+        "current": null,
+      }
+    }
     style={
       Object {
         "margin": "16px 0",
@@ -40,12 +45,12 @@ Array [
     </ol>
   </nav>,
   <div
-    className="ant-layout ant-layout-has-sider css-dev-only-do-not-override-mncuj7"
+    className="ant-layout ant-layout-has-sider css-dev-only-do-not-override-1rwa7y7 css-var-root"
     ref={null}
     style={Object {}}
   >
     <div
-      className="ant-layout css-dev-only-do-not-override-mncuj7"
+      className="ant-layout css-dev-only-do-not-override-1rwa7y7 css-var-root"
       ref={null}
       style={
         Object {
@@ -54,7 +59,7 @@ Array [
       }
     >
       <div
-        className="ant-card ant-card-bordered css-dev-only-do-not-override-mncuj7"
+        className="ant-card ant-card-bordered css-dev-only-do-not-override-1rwa7y7 css-var-root"
         ref={null}
         style={Object {}}
       >
@@ -63,11 +68,15 @@ Array [
           style={Object {}}
         >
           <div
-            className="ant-skeleton ant-skeleton-active css-dev-only-do-not-override-mncuj7"
-            style={Object {}}
+            className="ant-skeleton ant-skeleton-active css-dev-only-do-not-override-1rwa7y7 css-var-root"
+            ref={
+              Object {
+                "current": null,
+              }
+            }
           >
             <div
-              className="ant-skeleton-content"
+              className="ant-skeleton-section"
             >
               <h3
                 className="ant-skeleton-title"
@@ -157,7 +166,7 @@ Array [
       </div>
     </div>
     <aside
-      className="ant-layout-sider ant-layout-sider-dark css-dev-only-do-not-override-mncuj7"
+      className="ant-layout-sider ant-layout-sider-dark css-dev-only-do-not-override-1rwa7y7 css-var-root"
       ref={null}
       style={
         Object {
@@ -179,15 +188,14 @@ Array [
           }
         >
           <button
-            aria-describedby="test-id"
-            className="ant-btn css-dev-only-do-not-override-mncuj7 ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+            className="ant-btn css-dev-only-do-not-override-1rwa7y7 css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
             disabled={false}
             onClick={[Function]}
-            onKeyDown={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
             onPointerEnter={[Function]}
             onPointerLeave={[Function]}
+            onTouchStart={[Function]}
             ref={[Function]}
             style={
               Object {
@@ -199,7 +207,6 @@ Array [
             <span
               className="ant-btn-icon"
               ref={null}
-              style={Object {}}
             >
               <span
                 aria-label="filter"
@@ -233,7 +240,7 @@ Array [
           </button>
         </div>
         <ul
-          className="ant-menu ant-menu-root ant-menu-inline ant-menu-light css-dev-only-do-not-override-mncuj7"
+          className="ant-menu ant-menu-root ant-menu-inline ant-menu-light css-dev-only-do-not-override-1rwa7y7 css-var-root ant-menu-css-var"
           data-menu-list={true}
           onKeyDown={[Function]}
           ref={
@@ -250,7 +257,7 @@ Array [
           tabIndex={0}
         >
           <div
-            className="ant-select ant-select-outlined ant-select-auto-complete css-dev-only-do-not-override-mncuj7 ant-select-single ant-select-customize-input ant-select-show-search"
+            className="ant-select ant-select-outlined ant-select-auto-complete ant-select-customize css-var-root ant-select-css-var css-dev-only-do-not-override-1rwa7y7 ant-select-single ant-select-customize-input ant-select-show-search"
             eventKey="tmp_key-0"
             onBlur={[Function]}
             onFocus={[Function]}
@@ -271,120 +278,90 @@ Array [
             warnKey={true}
           >
             <div
-              className="ant-select-selector"
-              onClick={[Function]}
-              onMouseDown={[Function]}
-              ref={
-                Object {
-                  "current": null,
-                }
-              }
+              className="ant-select-content"
+              style={Object {}}
             >
-              <span
-                className="ant-select-selection-wrap"
+              <div
+                className="ant-space-compact css-dev-only-do-not-override-1rwa7y7 ant-input-search css-var-root ant-select-input css-dev-only-do-not-override-1rwa7y7"
+                ref={
+                  Object {
+                    "current": null,
+                  }
+                }
+                style={
+                  Object {
+                    "--select-input-width": undefined,
+                  }
+                }
               >
-                <span
-                  className="ant-select-selection-search"
+                <input
+                  aria-autocomplete="list"
+                  aria-expanded={false}
+                  aria-haspopup="listbox"
+                  autoComplete="new-password"
+                  className="ant-input css-dev-only-do-not-override-1rwa7y7 ant-input-outlined css-var-root ant-input-css-var ant-input-compact-item ant-input-compact-first-item"
+                  disabled={false}
+                  id="test-id"
+                  onBlur={[Function]}
+                  onChange={[Function]}
+                  onCompositionEnd={[Function]}
+                  onCompositionStart={[Function]}
+                  onFocus={[Function]}
+                  onKeyDown={[Function]}
+                  onKeyUp={[Function]}
+                  onPaste={[Function]}
+                  placeholder="saved filter"
+                  readOnly={false}
+                  ref={
+                    Object {
+                      "current": null,
+                    }
+                  }
+                  role="combobox"
+                  style={Object {}}
+                  type="search"
+                  value=""
+                />
+                <button
+                  className="ant-btn css-dev-only-do-not-override-1rwa7y7 css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-btn-compact-item ant-btn-compact-last-item ant-input-search-btn"
+                  disabled={false}
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  ref={[Function]}
+                  type="button"
                 >
                   <span
-                    className="ant-input-group-wrapper ant-input-group-wrapper-outlined css-dev-only-do-not-override-mncuj7 ant-input-search ant-select-selection-search-input"
-                    ref={
-                      Object {
-                        "current": null,
-                      }
-                    }
-                    style={
-                      Object {
-                        "opacity": null,
-                      }
-                    }
+                    className="ant-btn-icon"
+                    ref={null}
                   >
                     <span
-                      className="ant-input-wrapper ant-input-group css-dev-only-do-not-override-mncuj7"
+                      aria-label="search"
+                      className="anticon anticon-search"
+                      ref={null}
+                      role="img"
                     >
-                      <input
-                        aria-autocomplete="list"
-                        aria-controls="rc_select_TEST_OR_SSR_list"
-                        aria-expanded={false}
-                        aria-haspopup="listbox"
-                        aria-owns="rc_select_TEST_OR_SSR_list"
-                        autoComplete="off"
-                        className="ant-input css-dev-only-do-not-override-mncuj7 ant-input-outlined"
-                        disabled={false}
-                        id="rc_select_TEST_OR_SSR"
-                        onBlur={[Function]}
-                        onChange={[Function]}
-                        onCompositionEnd={[Function]}
-                        onCompositionStart={[Function]}
-                        onFocus={[Function]}
-                        onKeyDown={[Function]}
-                        onKeyUp={[Function]}
-                        onMouseDown={[Function]}
-                        onPaste={[Function]}
-                        placeholder="saved filter"
-                        readOnly={false}
+                      <svg
+                        aria-hidden="true"
+                        data-icon="search"
+                        fill="currentColor"
+                        focusable="false"
+                        height="1em"
                         ref={
                           Object {
                             "current": null,
                           }
                         }
-                        role="combobox"
-                        type="search"
-                        unselectable={null}
-                        value=""
-                      />
-                      <span
-                        className="ant-input-group-addon"
+                        viewBox="64 64 896 896"
+                        width="1em"
                       >
-                        <button
-                          className="ant-btn css-dev-only-do-not-override-mncuj7 ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-input-search-button"
-                          disabled={false}
-                          onClick={[Function]}
-                          onMouseDown={[Function]}
-                          ref={[Function]}
-                          style={Object {}}
-                          type="button"
-                        >
-                          <span
-                            className="ant-btn-icon"
-                            ref={null}
-                            style={Object {}}
-                          >
-                            <span
-                              aria-label="search"
-                              className="anticon anticon-search"
-                              ref={null}
-                              role="img"
-                            >
-                              <svg
-                                aria-hidden="true"
-                                data-icon="search"
-                                fill="currentColor"
-                                focusable="false"
-                                height="1em"
-                                ref={
-                                  Object {
-                                    "current": null,
-                                  }
-                                }
-                                viewBox="64 64 896 896"
-                                width="1em"
-                              >
-                                <path
-                                  d="M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"
-                                />
-                              </svg>
-                            </span>
-                          </span>
-                        </button>
-                      </span>
+                        <path
+                          d="M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"
+                        />
+                      </svg>
                     </span>
                   </span>
-                </span>
-                <span
-                  className="ant-select-selection-placeholder"
-                />
-              </span>
+                </button>
+              </div>
             </div>
           </div>
           <li
@@ -396,17 +373,18 @@ Array [
             style={Object {}}
           >
             <div
-              aria-controls="rc-menu-uuid-test-tmp_key-1-popup"
+              aria-controls="rc-menu-uuid-test-id-tmp_key-1-popup"
               aria-expanded={false}
               aria-haspopup={true}
               className="ant-menu-submenu-title"
-              data-menu-id="rc-menu-uuid-test-tmp_key-1"
+              data-menu-id="rc-menu-uuid-test-id-tmp_key-1"
               onClick={[Function]}
               onFocus={[Function]}
               onMouseEnter={[Function]}
               onMouseLeave={[Function]}
               onPointerEnter={[Function]}
               onPointerLeave={[Function]}
+              onTouchStart={[Function]}
               ref={[Function]}
               role="menuitem"
               style={
@@ -422,6 +400,7 @@ Array [
                 className="anticon anticon-setting ant-menu-item-icon"
                 ref={null}
                 role="img"
+                style={Object {}}
               >
                 <svg
                   aria-hidden="true"
@@ -461,12 +440,12 @@ Array [
             style={Object {}}
           >
             <div
-              aria-controls="rc-menu-uuid-test-recents-popup"
+              aria-controls="rc-menu-uuid-test-id-recents-popup"
               aria-disabled={true}
               aria-expanded={true}
               aria-haspopup={true}
               className="ant-menu-submenu-title"
-              data-menu-id="rc-menu-uuid-test-recents"
+              data-menu-id="rc-menu-uuid-test-id-recents"
               onClick={[Function]}
               onFocus={[Function]}
               ref={[Function]}
@@ -484,6 +463,7 @@ Array [
                 className="anticon anticon-field-time ant-menu-item-icon"
                 ref={null}
                 role="img"
+                style={Object {}}
               >
                 <svg
                   aria-hidden="true"
@@ -519,8 +499,12 @@ Array [
             <ul
               className="ant-menu ant-menu-sub ant-menu-inline"
               data-menu-list={true}
-              id="rc-menu-uuid-test-recents-popup"
-              ref={[Function]}
+              id="rc-menu-uuid-test-id-recents-popup"
+              ref={
+                Object {
+                  "current": null,
+                }
+              }
               role="menu"
             />
           </li>
@@ -534,7 +518,7 @@ Array [
           }
         >
           <div
-            className="ant-select ant-select-outlined ant-select-auto-complete css-dev-only-do-not-override-mncuj7 ant-select-single ant-select-customize-input ant-select-show-search"
+            className="ant-select ant-select-outlined ant-select-auto-complete ant-select-customize css-var-root ant-select-css-var css-dev-only-do-not-override-1rwa7y7 ant-select-single ant-select-customize-input ant-select-show-search"
             eventKey="tmp_key-0"
             onBlur={[Function]}
             onFocus={[Function]}
@@ -555,120 +539,90 @@ Array [
             warnKey={true}
           >
             <div
-              className="ant-select-selector"
-              onClick={[Function]}
-              onMouseDown={[Function]}
-              ref={
-                Object {
-                  "current": null,
-                }
-              }
+              className="ant-select-content"
+              style={Object {}}
             >
-              <span
-                className="ant-select-selection-wrap"
+              <div
+                className="ant-space-compact css-dev-only-do-not-override-1rwa7y7 ant-input-search css-var-root ant-select-input css-dev-only-do-not-override-1rwa7y7"
+                ref={
+                  Object {
+                    "current": null,
+                  }
+                }
+                style={
+                  Object {
+                    "--select-input-width": undefined,
+                  }
+                }
               >
-                <span
-                  className="ant-select-selection-search"
+                <input
+                  aria-autocomplete="list"
+                  aria-expanded={false}
+                  aria-haspopup="listbox"
+                  autoComplete="new-password"
+                  className="ant-input css-dev-only-do-not-override-1rwa7y7 ant-input-outlined css-var-root ant-input-css-var ant-input-compact-item ant-input-compact-first-item"
+                  disabled={false}
+                  id="test-id"
+                  onBlur={[Function]}
+                  onChange={[Function]}
+                  onCompositionEnd={[Function]}
+                  onCompositionStart={[Function]}
+                  onFocus={[Function]}
+                  onKeyDown={[Function]}
+                  onKeyUp={[Function]}
+                  onPaste={[Function]}
+                  placeholder="saved filter"
+                  readOnly={false}
+                  ref={
+                    Object {
+                      "current": null,
+                    }
+                  }
+                  role="combobox"
+                  style={Object {}}
+                  type="search"
+                  value=""
+                />
+                <button
+                  className="ant-btn css-dev-only-do-not-override-1rwa7y7 css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-btn-compact-item ant-btn-compact-last-item ant-input-search-btn"
+                  disabled={false}
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  ref={[Function]}
+                  type="button"
                 >
                   <span
-                    className="ant-input-group-wrapper ant-input-group-wrapper-outlined css-dev-only-do-not-override-mncuj7 ant-input-search ant-select-selection-search-input"
-                    ref={
-                      Object {
-                        "current": null,
-                      }
-                    }
-                    style={
-                      Object {
-                        "opacity": null,
-                      }
-                    }
+                    className="ant-btn-icon"
+                    ref={null}
                   >
                     <span
-                      className="ant-input-wrapper ant-input-group css-dev-only-do-not-override-mncuj7"
+                      aria-label="search"
+                      className="anticon anticon-search"
+                      ref={null}
+                      role="img"
                     >
-                      <input
-                        aria-autocomplete="list"
-                        aria-controls="rc_select_TEST_OR_SSR_list"
-                        aria-expanded={false}
-                        aria-haspopup="listbox"
-                        aria-owns="rc_select_TEST_OR_SSR_list"
-                        autoComplete="off"
-                        className="ant-input css-dev-only-do-not-override-mncuj7 ant-input-outlined"
-                        disabled={false}
-                        id="rc_select_TEST_OR_SSR"
-                        onBlur={[Function]}
-                        onChange={[Function]}
-                        onCompositionEnd={[Function]}
-                        onCompositionStart={[Function]}
-                        onFocus={[Function]}
-                        onKeyDown={[Function]}
-                        onKeyUp={[Function]}
-                        onMouseDown={[Function]}
-                        onPaste={[Function]}
-                        placeholder="saved filter"
-                        readOnly={false}
+                      <svg
+                        aria-hidden="true"
+                        data-icon="search"
+                        fill="currentColor"
+                        focusable="false"
+                        height="1em"
                         ref={
                           Object {
                             "current": null,
                           }
                         }
-                        role="combobox"
-                        type="search"
-                        unselectable={null}
-                        value=""
-                      />
-                      <span
-                        className="ant-input-group-addon"
+                        viewBox="64 64 896 896"
+                        width="1em"
                       >
-                        <button
-                          className="ant-btn css-dev-only-do-not-override-mncuj7 ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-input-search-button"
-                          disabled={false}
-                          onClick={[Function]}
-                          onMouseDown={[Function]}
-                          ref={[Function]}
-                          style={Object {}}
-                          type="button"
-                        >
-                          <span
-                            className="ant-btn-icon"
-                            ref={null}
-                            style={Object {}}
-                          >
-                            <span
-                              aria-label="search"
-                              className="anticon anticon-search"
-                              ref={null}
-                              role="img"
-                            >
-                              <svg
-                                aria-hidden="true"
-                                data-icon="search"
-                                fill="currentColor"
-                                focusable="false"
-                                height="1em"
-                                ref={
-                                  Object {
-                                    "current": null,
-                                  }
-                                }
-                                viewBox="64 64 896 896"
-                                width="1em"
-                              >
-                                <path
-                                  d="M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"
-                                />
-                              </svg>
-                            </span>
-                          </span>
-                        </button>
-                      </span>
+                        <path
+                          d="M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"
+                        />
+                      </svg>
                     </span>
                   </span>
-                </span>
-                <span
-                  className="ant-select-selection-placeholder"
-                />
-              </span>
+                </button>
+              </div>
             </div>
           </div>
         </div>
@@ -681,7 +635,12 @@ Array [
 exports[`Renders issues and filters 2`] = `
 Array [
   <nav
-    className="ant-breadcrumb css-dev-only-do-not-override-mncuj7"
+    className="ant-breadcrumb css-dev-only-do-not-override-1rwa7y7 css-var-root"
+    ref={
+      Object {
+        "current": null,
+      }
+    }
     style={
       Object {
         "margin": "16px 0",
@@ -718,12 +677,12 @@ Array [
     </ol>
   </nav>,
   <div
-    className="ant-layout ant-layout-has-sider css-dev-only-do-not-override-mncuj7"
+    className="ant-layout ant-layout-has-sider css-dev-only-do-not-override-1rwa7y7 css-var-root"
     ref={null}
     style={Object {}}
   >
     <div
-      className="ant-layout css-dev-only-do-not-override-mncuj7"
+      className="ant-layout css-dev-only-do-not-override-1rwa7y7 css-var-root"
       ref={null}
       style={
         Object {
@@ -732,7 +691,7 @@ Array [
       }
     >
       <div
-        className="ant-card ant-card-bordered ant-card-small css-dev-only-do-not-override-mncuj7"
+        className="ant-card ant-card-bordered ant-card-small css-dev-only-do-not-override-1rwa7y7 css-var-root"
         ref={null}
         style={Object {}}
       >
@@ -745,7 +704,6 @@ Array [
           >
             <div
               className="ant-card-head-title"
-              style={Object {}}
             >
               <span
                 aria-label="fire"
@@ -782,14 +740,18 @@ Array [
             </div>
             <div
               className="ant-card-extra"
-              style={Object {}}
             >
               <a
-                className="ant-typography css-dev-only-do-not-override-mncuj7"
+                className="ant-typography ant-typography-link css-dev-only-do-not-override-1rwa7y7 css-var-root"
                 href="/run/0/issue/11"
+                onClick={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
                 ref={[Function]}
                 style={
                   Object {
+                    "--ant-typography-shimmer-motion-time": undefined,
+                    "--ant-typography-shimmer-wait-time": undefined,
                     "WebkitLineClamp": undefined,
                   }
                 }
@@ -804,32 +766,35 @@ Array [
           style={Object {}}
         >
           <div
-            className="ant-row css-dev-only-do-not-override-mncuj7"
+            className="ant-row css-dev-only-do-not-override-1rwa7y7 css-var-root"
             ref={null}
             style={
               Object {
-                "marginLeft": "-4px",
-                "marginRight": "-4px",
+                "marginInline": "-4px",
                 "rowGap": 8,
               }
             }
           >
             <div
-              className="ant-col ant-col-4 css-dev-only-do-not-override-mncuj7"
+              className="ant-col ant-col-4 css-dev-only-do-not-override-1rwa7y7 css-var-root"
               ref={null}
               style={
                 Object {
-                  "paddingLeft": "4px",
-                  "paddingRight": "4px",
+                  "paddingInline": "4px",
                   "textAlign": "right",
                 }
               }
             >
               <span
-                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+                onClick={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
                 ref={[Function]}
                 style={
                   Object {
+                    "--ant-typography-shimmer-motion-time": undefined,
+                    "--ant-typography-shimmer-wait-time": undefined,
                     "WebkitLineClamp": undefined,
                   }
                 }
@@ -838,34 +803,41 @@ Array [
               </span>
             </div>
             <div
-              className="ant-col ant-col-20 css-dev-only-do-not-override-mncuj7"
+              className="ant-col ant-col-20 css-dev-only-do-not-override-1rwa7y7 css-var-root"
               ref={null}
               style={
                 Object {
-                  "paddingLeft": "4px",
-                  "paddingRight": "4px",
+                  "paddingInline": "4px",
                 }
               }
             >
               <span
-                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+                onClick={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
                 ref={[Function]}
                 style={
                   Object {
+                    "--ant-typography-shimmer-motion-time": undefined,
+                    "--ant-typography-shimmer-wait-time": undefined,
                     "WebkitLineClamp": undefined,
                   }
                 }
               >
                 <span
-                  aria-describedby="test-id"
-                  className="ant-typography css-dev-only-do-not-override-mncuj7"
+                  className="ant-typography css-dev-only-do-not-override-1rwa7y7 css-var-root"
+                  onClick={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
                   onPointerEnter={[Function]}
                   onPointerLeave={[Function]}
+                  onTouchStart={[Function]}
                   ref={[Function]}
                   style={
                     Object {
+                      "--ant-typography-shimmer-motion-time": undefined,
+                      "--ant-typography-shimmer-wait-time": undefined,
                       "WebkitLineClamp": undefined,
                     }
                   }
@@ -880,32 +852,35 @@ Array [
             </div>
           </div>
           <div
-            className="ant-row css-dev-only-do-not-override-mncuj7"
+            className="ant-row css-dev-only-do-not-override-1rwa7y7 css-var-root"
             ref={null}
             style={
               Object {
-                "marginLeft": "-4px",
-                "marginRight": "-4px",
+                "marginInline": "-4px",
                 "rowGap": 8,
               }
             }
           >
             <div
-              className="ant-col ant-col-4 css-dev-only-do-not-override-mncuj7"
+              className="ant-col ant-col-4 css-dev-only-do-not-override-1rwa7y7 css-var-root"
               ref={null}
               style={
                 Object {
-                  "paddingLeft": "4px",
-                  "paddingRight": "4px",
+                  "paddingInline": "4px",
                   "textAlign": "right",
                 }
               }
             >
               <span
-                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+                onClick={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
                 ref={[Function]}
                 style={
                   Object {
+                    "--ant-typography-shimmer-motion-time": undefined,
+                    "--ant-typography-shimmer-wait-time": undefined,
                     "WebkitLineClamp": undefined,
                   }
                 }
@@ -914,20 +889,24 @@ Array [
               </span>
             </div>
             <div
-              className="ant-col ant-col-20 css-dev-only-do-not-override-mncuj7"
+              className="ant-col ant-col-20 css-dev-only-do-not-override-1rwa7y7 css-var-root"
               ref={null}
               style={
                 Object {
-                  "paddingLeft": "4px",
-                  "paddingRight": "4px",
+                  "paddingInline": "4px",
                 }
               }
             >
               <span
-                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+                onClick={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
                 ref={[Function]}
                 style={
                   Object {
+                    "--ant-typography-shimmer-motion-time": undefined,
+                    "--ant-typography-shimmer-wait-time": undefined,
                     "WebkitLineClamp": undefined,
                   }
                 }
@@ -937,32 +916,35 @@ Array [
             </div>
           </div>
           <div
-            className="ant-row css-dev-only-do-not-override-mncuj7"
+            className="ant-row css-dev-only-do-not-override-1rwa7y7 css-var-root"
             ref={null}
             style={
               Object {
-                "marginLeft": "-4px",
-                "marginRight": "-4px",
+                "marginInline": "-4px",
                 "rowGap": 8,
               }
             }
           >
             <div
-              className="ant-col ant-col-4 css-dev-only-do-not-override-mncuj7"
+              className="ant-col ant-col-4 css-dev-only-do-not-override-1rwa7y7 css-var-root"
               ref={null}
               style={
                 Object {
-                  "paddingLeft": "4px",
-                  "paddingRight": "4px",
+                  "paddingInline": "4px",
                   "textAlign": "right",
                 }
               }
             >
               <span
-                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+                onClick={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
                 ref={[Function]}
                 style={
                   Object {
+                    "--ant-typography-shimmer-motion-time": undefined,
+                    "--ant-typography-shimmer-wait-time": undefined,
                     "WebkitLineClamp": undefined,
                   }
                 }
@@ -971,34 +953,38 @@ Array [
               </span>
             </div>
             <div
-              className="ant-col ant-col-20 css-dev-only-do-not-override-mncuj7"
+              className="ant-col ant-col-20 css-dev-only-do-not-override-1rwa7y7 css-var-root"
               ref={null}
               style={
                 Object {
-                  "paddingLeft": "4px",
-                  "paddingRight": "4px",
+                  "paddingInline": "4px",
                 }
               }
             >
               <span
-                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+                onClick={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
                 ref={[Function]}
                 style={
                   Object {
+                    "--ant-typography-shimmer-motion-time": undefined,
+                    "--ant-typography-shimmer-wait-time": undefined,
                     "WebkitLineClamp": undefined,
                   }
                 }
               >
                 <span
-                  aria-describedby="test-id"
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
                   onPointerEnter={[Function]}
                   onPointerLeave={[Function]}
+                  onTouchStart={[Function]}
                   ref={[Function]}
                 >
                   <div
-                    className="ant-select ant-select-sm ant-select-outlined css-dev-only-do-not-override-mncuj7 ant-select-single ant-select-show-arrow"
+                    className="ant-select ant-select-sm ant-select-outlined css-var-root ant-select-css-var css-dev-only-do-not-override-1rwa7y7 ant-select-single ant-select-show-arrow"
                     onBlur={[Function]}
                     onFocus={[Function]}
                     onKeyDown={[Function]}
@@ -1016,78 +1002,47 @@ Array [
                     }
                   >
                     <div
-                      className="ant-select-selector"
-                      onClick={[Function]}
-                      onMouseDown={[Function]}
-                      ref={
-                        Object {
-                          "current": null,
-                        }
-                      }
+                      className="ant-select-content ant-select-content-has-value"
+                      title="Uncategorized"
                     >
-                      <span
-                        className="ant-select-selection-wrap"
-                      >
-                        <span
-                          className="ant-select-selection-search"
-                        >
-                          <input
-                            aria-autocomplete="list"
-                            aria-controls="rc_select_TEST_OR_SSR_list"
-                            aria-expanded={false}
-                            aria-haspopup="listbox"
-                            aria-owns="rc_select_TEST_OR_SSR_list"
-                            autoComplete="off"
-                            className="ant-select-selection-search-input"
-                            disabled={false}
-                            id="rc_select_TEST_OR_SSR"
-                            onBlur={[Function]}
-                            onChange={[Function]}
-                            onCompositionEnd={[Function]}
-                            onCompositionStart={[Function]}
-                            onKeyDown={[Function]}
-                            onMouseDown={[Function]}
-                            onPaste={[Function]}
-                            readOnly={true}
-                            ref={
-                              Object {
-                                "current": null,
-                              }
-                            }
-                            role="combobox"
-                            style={
-                              Object {
-                                "opacity": 0,
-                              }
-                            }
-                            type="search"
-                            unselectable="on"
-                            value=""
-                          />
-                        </span>
-                        <span
-                          className="ant-select-selection-item"
-                          title="Uncategorized"
-                        >
-                          Uncategorized
-                        </span>
-                      </span>
+                      Uncategorized
+                      <input
+                        aria-autocomplete="list"
+                        aria-expanded={false}
+                        aria-haspopup="listbox"
+                        autoComplete="new-password"
+                        className="ant-select-input"
+                        disabled={false}
+                        id="test-id"
+                        onBlur={[Function]}
+                        onChange={[Function]}
+                        onCompositionEnd={[Function]}
+                        onCompositionStart={[Function]}
+                        onKeyDown={[Function]}
+                        onPaste={[Function]}
+                        readOnly={true}
+                        ref={
+                          Object {
+                            "current": null,
+                          }
+                        }
+                        role="combobox"
+                        style={
+                          Object {
+                            "--select-input-width": undefined,
+                          }
+                        }
+                        type="text"
+                        value=""
+                      />
                     </div>
-                    <span
-                      aria-hidden={true}
-                      className="ant-select-arrow"
-                      onMouseDown={[Function]}
-                      style={
-                        Object {
-                          "WebkitUserSelect": "none",
-                          "userSelect": "none",
-                        }
-                      }
-                      unselectable="on"
+                    <div
+                      className="ant-select-suffix"
                     >
                       <span
+                        aria-hidden="true"
                         aria-label="down"
-                        className="anticon anticon-down ant-select-suffix"
+                        className="anticon anticon-down"
                         ref={null}
                         role="img"
                       >
@@ -1110,39 +1065,42 @@ Array [
                           />
                         </svg>
                       </span>
-                    </span>
+                    </div>
                   </div>
                 </span>
               </span>
             </div>
           </div>
           <div
-            className="ant-row css-dev-only-do-not-override-mncuj7"
+            className="ant-row css-dev-only-do-not-override-1rwa7y7 css-var-root"
             ref={null}
             style={
               Object {
-                "marginLeft": "-4px",
-                "marginRight": "-4px",
+                "marginInline": "-4px",
                 "rowGap": 8,
               }
             }
           >
             <div
-              className="ant-col ant-col-4 css-dev-only-do-not-override-mncuj7"
+              className="ant-col ant-col-4 css-dev-only-do-not-override-1rwa7y7 css-var-root"
               ref={null}
               style={
                 Object {
-                  "paddingLeft": "4px",
-                  "paddingRight": "4px",
+                  "paddingInline": "4px",
                   "textAlign": "right",
                 }
               }
             >
               <span
-                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+                onClick={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
                 ref={[Function]}
                 style={
                   Object {
+                    "--ant-typography-shimmer-motion-time": undefined,
+                    "--ant-typography-shimmer-wait-time": undefined,
                     "WebkitLineClamp": undefined,
                   }
                 }
@@ -1151,29 +1109,38 @@ Array [
               </span>
             </div>
             <div
-              className="ant-col ant-col-20 css-dev-only-do-not-override-mncuj7"
+              className="ant-col ant-col-20 css-dev-only-do-not-override-1rwa7y7 css-var-root"
               ref={null}
               style={
                 Object {
-                  "paddingLeft": "4px",
-                  "paddingRight": "4px",
+                  "paddingInline": "4px",
                 }
               }
             >
               <span
-                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+                onClick={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
                 ref={[Function]}
                 style={
                   Object {
+                    "--ant-typography-shimmer-motion-time": undefined,
+                    "--ant-typography-shimmer-wait-time": undefined,
                     "WebkitLineClamp": undefined,
                   }
                 }
               >
                 <span
-                  className="ant-typography css-dev-only-do-not-override-mncuj7"
+                  className="ant-typography css-dev-only-do-not-override-1rwa7y7 css-var-root"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
                   ref={[Function]}
                   style={
                     Object {
+                      "--ant-typography-shimmer-motion-time": undefined,
+                      "--ant-typography-shimmer-wait-time": undefined,
                       "WebkitLineClamp": undefined,
                     }
                   }
@@ -1186,32 +1153,35 @@ Array [
             </div>
           </div>
           <div
-            className="ant-row css-dev-only-do-not-override-mncuj7"
+            className="ant-row css-dev-only-do-not-override-1rwa7y7 css-var-root"
             ref={null}
             style={
               Object {
-                "marginLeft": "-4px",
-                "marginRight": "-4px",
+                "marginInline": "-4px",
                 "rowGap": 8,
               }
             }
           >
             <div
-              className="ant-col ant-col-4 css-dev-only-do-not-override-mncuj7"
+              className="ant-col ant-col-4 css-dev-only-do-not-override-1rwa7y7 css-var-root"
               ref={null}
               style={
                 Object {
-                  "paddingLeft": "4px",
-                  "paddingRight": "4px",
+                  "paddingInline": "4px",
                   "textAlign": "right",
                 }
               }
             >
               <span
-                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+                onClick={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
                 ref={[Function]}
                 style={
                   Object {
+                    "--ant-typography-shimmer-motion-time": undefined,
+                    "--ant-typography-shimmer-wait-time": undefined,
                     "WebkitLineClamp": undefined,
                   }
                 }
@@ -1220,34 +1190,41 @@ Array [
               </span>
             </div>
             <div
-              className="ant-col ant-col-20 css-dev-only-do-not-override-mncuj7"
+              className="ant-col ant-col-20 css-dev-only-do-not-override-1rwa7y7 css-var-root"
               ref={null}
               style={
                 Object {
-                  "paddingLeft": "4px",
-                  "paddingRight": "4px",
+                  "paddingInline": "4px",
                 }
               }
             >
               <span
-                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+                onClick={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
                 ref={[Function]}
                 style={
                   Object {
+                    "--ant-typography-shimmer-motion-time": undefined,
+                    "--ant-typography-shimmer-wait-time": undefined,
                     "WebkitLineClamp": undefined,
                   }
                 }
               >
                 <span
-                  aria-describedby="test-id"
-                  className="ant-typography css-dev-only-do-not-override-mncuj7"
+                  className="ant-typography css-dev-only-do-not-override-1rwa7y7 css-var-root"
+                  onClick={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
                   onPointerEnter={[Function]}
                   onPointerLeave={[Function]}
+                  onTouchStart={[Function]}
                   ref={[Function]}
                   style={
                     Object {
+                      "--ant-typography-shimmer-motion-time": undefined,
+                      "--ant-typography-shimmer-wait-time": undefined,
                       "WebkitLineClamp": undefined,
                       "wordBreak": "break-all",
                     }
@@ -1261,32 +1238,35 @@ Array [
             </div>
           </div>
           <div
-            className="ant-row css-dev-only-do-not-override-mncuj7"
+            className="ant-row css-dev-only-do-not-override-1rwa7y7 css-var-root"
             ref={null}
             style={
               Object {
-                "marginLeft": "-4px",
-                "marginRight": "-4px",
+                "marginInline": "-4px",
                 "rowGap": 8,
               }
             }
           >
             <div
-              className="ant-col ant-col-4 css-dev-only-do-not-override-mncuj7"
+              className="ant-col ant-col-4 css-dev-only-do-not-override-1rwa7y7 css-var-root"
               ref={null}
               style={
                 Object {
-                  "paddingLeft": "4px",
-                  "paddingRight": "4px",
+                  "paddingInline": "4px",
                   "textAlign": "right",
                 }
               }
             >
               <span
-                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+                onClick={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
                 ref={[Function]}
                 style={
                   Object {
+                    "--ant-typography-shimmer-motion-time": undefined,
+                    "--ant-typography-shimmer-wait-time": undefined,
                     "WebkitLineClamp": undefined,
                   }
                 }
@@ -1295,32 +1275,35 @@ Array [
               </span>
             </div>
             <div
-              className="ant-col ant-col-20 css-dev-only-do-not-override-mncuj7"
+              className="ant-col ant-col-20 css-dev-only-do-not-override-1rwa7y7 css-var-root"
               ref={null}
               style={
                 Object {
-                  "paddingLeft": "4px",
-                  "paddingRight": "4px",
+                  "paddingInline": "4px",
                 }
               }
             >
               <span
-                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+                onClick={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
                 ref={[Function]}
                 style={
                   Object {
+                    "--ant-typography-shimmer-motion-time": undefined,
+                    "--ant-typography-shimmer-wait-time": undefined,
                     "WebkitLineClamp": undefined,
                   }
                 }
               >
                 <span
-                  aria-describedby="test-id"
                   aria-label="code"
                   className="anticon anticon-code"
                   onClick={[Function]}
-                  onKeyDown={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
+                  onTouchStart={[Function]}
                   ref={[Function]}
                   role="img"
                   tabIndex={-1}
@@ -1355,15 +1338,18 @@ Array [
                 </span>
                  
                 <span
-                  aria-describedby="test-id"
-                  className="ant-typography css-dev-only-do-not-override-mncuj7"
+                  className="ant-typography css-dev-only-do-not-override-1rwa7y7 css-var-root"
+                  onClick={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
                   onPointerEnter={[Function]}
                   onPointerLeave={[Function]}
+                  onTouchStart={[Function]}
                   ref={[Function]}
                   style={
                     Object {
+                      "--ant-typography-shimmer-motion-time": undefined,
+                      "--ant-typography-shimmer-wait-time": undefined,
                       "WebkitLineClamp": undefined,
                       "wordBreak": "break-all",
                     }
@@ -1377,32 +1363,35 @@ Array [
             </div>
           </div>
           <div
-            className="ant-row css-dev-only-do-not-override-mncuj7"
+            className="ant-row css-dev-only-do-not-override-1rwa7y7 css-var-root"
             ref={null}
             style={
               Object {
-                "marginLeft": "-4px",
-                "marginRight": "-4px",
+                "marginInline": "-4px",
                 "rowGap": 8,
               }
             }
           >
             <div
-              className="ant-col ant-col-4 css-dev-only-do-not-override-mncuj7"
+              className="ant-col ant-col-4 css-dev-only-do-not-override-1rwa7y7 css-var-root"
               ref={null}
               style={
                 Object {
-                  "paddingLeft": "4px",
-                  "paddingRight": "4px",
+                  "paddingInline": "4px",
                   "textAlign": "right",
                 }
               }
             >
               <span
-                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+                onClick={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
                 ref={[Function]}
                 style={
                   Object {
+                    "--ant-typography-shimmer-motion-time": undefined,
+                    "--ant-typography-shimmer-wait-time": undefined,
                     "WebkitLineClamp": undefined,
                   }
                 }
@@ -1411,40 +1400,40 @@ Array [
               </span>
             </div>
             <div
-              className="ant-col ant-col-20 css-dev-only-do-not-override-mncuj7"
+              className="ant-col ant-col-20 css-dev-only-do-not-override-1rwa7y7 css-var-root"
               ref={null}
               style={
                 Object {
-                  "paddingLeft": "4px",
-                  "paddingRight": "4px",
+                  "paddingInline": "4px",
                 }
               }
             >
               <span
-                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+                onClick={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
                 ref={[Function]}
                 style={
                   Object {
+                    "--ant-typography-shimmer-motion-time": undefined,
+                    "--ant-typography-shimmer-wait-time": undefined,
                     "WebkitLineClamp": undefined,
                   }
                 }
               >
                 <span
-                  aria-describedby="test-id"
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
                   onPointerEnter={[Function]}
                   onPointerLeave={[Function]}
+                  onTouchStart={[Function]}
                   ref={[Function]}
                 >
                   <span
-                    className="ant-tag ant-tag-green css-dev-only-do-not-override-mncuj7"
+                    className="ant-tag ant-tag-filled ant-tag-green css-dev-only-do-not-override-1rwa7y7 css-var-root"
                     ref={null}
-                    style={
-                      Object {
-                        "backgroundColor": undefined,
-                      }
-                    }
+                    style={Object {}}
                   >
                     TestSource
                   </span>
@@ -1453,15 +1442,18 @@ Array [
                 at
                  
                 <span
-                  aria-describedby="test-id"
-                  className="ant-typography css-dev-only-do-not-override-mncuj7"
+                  className="ant-typography css-dev-only-do-not-override-1rwa7y7 css-var-root"
+                  onClick={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
                   onPointerEnter={[Function]}
                   onPointerLeave={[Function]}
+                  onTouchStart={[Function]}
                   ref={[Function]}
                   style={
                     Object {
+                      "--ant-typography-shimmer-motion-time": undefined,
+                      "--ant-typography-shimmer-wait-time": undefined,
                       "WebkitLineClamp": undefined,
                     }
                   }
@@ -1474,11 +1466,11 @@ Array [
                 </span>
                 <br />
                 <div
-                  aria-describedby="test-id"
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
                   onPointerEnter={[Function]}
                   onPointerLeave={[Function]}
+                  onTouchStart={[Function]}
                   ref={[Function]}
                   style={
                     Object {
@@ -1487,13 +1479,9 @@ Array [
                   }
                 >
                   <span
-                    className="ant-tag css-dev-only-do-not-override-mncuj7"
+                    className="ant-tag ant-tag-filled css-dev-only-do-not-override-1rwa7y7 css-var-root"
                     ref={null}
-                    style={
-                      Object {
-                        "backgroundColor": undefined,
-                      }
-                    }
+                    style={Object {}}
                   >
                     TestSource
                   </span>
@@ -1502,32 +1490,35 @@ Array [
             </div>
           </div>
           <div
-            className="ant-row css-dev-only-do-not-override-mncuj7"
+            className="ant-row css-dev-only-do-not-override-1rwa7y7 css-var-root"
             ref={null}
             style={
               Object {
-                "marginLeft": "-4px",
-                "marginRight": "-4px",
+                "marginInline": "-4px",
                 "rowGap": 8,
               }
             }
           >
             <div
-              className="ant-col ant-col-4 css-dev-only-do-not-override-mncuj7"
+              className="ant-col ant-col-4 css-dev-only-do-not-override-1rwa7y7 css-var-root"
               ref={null}
               style={
                 Object {
-                  "paddingLeft": "4px",
-                  "paddingRight": "4px",
+                  "paddingInline": "4px",
                   "textAlign": "right",
                 }
               }
             >
               <span
-                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+                onClick={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
                 ref={[Function]}
                 style={
                   Object {
+                    "--ant-typography-shimmer-motion-time": undefined,
+                    "--ant-typography-shimmer-wait-time": undefined,
                     "WebkitLineClamp": undefined,
                   }
                 }
@@ -1536,40 +1527,40 @@ Array [
               </span>
             </div>
             <div
-              className="ant-col ant-col-20 css-dev-only-do-not-override-mncuj7"
+              className="ant-col ant-col-20 css-dev-only-do-not-override-1rwa7y7 css-var-root"
               ref={null}
               style={
                 Object {
-                  "paddingLeft": "4px",
-                  "paddingRight": "4px",
+                  "paddingInline": "4px",
                 }
               }
             >
               <span
-                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+                onClick={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
                 ref={[Function]}
                 style={
                   Object {
+                    "--ant-typography-shimmer-motion-time": undefined,
+                    "--ant-typography-shimmer-wait-time": undefined,
                     "WebkitLineClamp": undefined,
                   }
                 }
               >
                 <span
-                  aria-describedby="test-id"
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
                   onPointerEnter={[Function]}
                   onPointerLeave={[Function]}
+                  onTouchStart={[Function]}
                   ref={[Function]}
                 >
                   <span
-                    className="ant-tag ant-tag-red css-dev-only-do-not-override-mncuj7"
+                    className="ant-tag ant-tag-filled ant-tag-red css-dev-only-do-not-override-1rwa7y7 css-var-root"
                     ref={null}
-                    style={
-                      Object {
-                        "backgroundColor": undefined,
-                      }
-                    }
+                    style={Object {}}
                   >
                     TestSink
                   </span>
@@ -1578,15 +1569,18 @@ Array [
                 at
                  
                 <span
-                  aria-describedby="test-id"
-                  className="ant-typography css-dev-only-do-not-override-mncuj7"
+                  className="ant-typography css-dev-only-do-not-override-1rwa7y7 css-var-root"
+                  onClick={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
                   onPointerEnter={[Function]}
                   onPointerLeave={[Function]}
+                  onTouchStart={[Function]}
                   ref={[Function]}
                   style={
                     Object {
+                      "--ant-typography-shimmer-motion-time": undefined,
+                      "--ant-typography-shimmer-wait-time": undefined,
                       "WebkitLineClamp": undefined,
                     }
                   }
@@ -1599,11 +1593,11 @@ Array [
                 </span>
                 <br />
                 <div
-                  aria-describedby="test-id"
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
                   onPointerEnter={[Function]}
                   onPointerLeave={[Function]}
+                  onTouchStart={[Function]}
                   ref={[Function]}
                   style={
                     Object {
@@ -1612,13 +1606,9 @@ Array [
                   }
                 >
                   <span
-                    className="ant-tag css-dev-only-do-not-override-mncuj7"
+                    className="ant-tag ant-tag-filled css-dev-only-do-not-override-1rwa7y7 css-var-root"
                     ref={null}
-                    style={
-                      Object {
-                        "backgroundColor": undefined,
-                      }
-                    }
+                    style={Object {}}
                   >
                     TestSink
                   </span>
@@ -1627,32 +1617,35 @@ Array [
             </div>
           </div>
           <div
-            className="ant-row css-dev-only-do-not-override-mncuj7"
+            className="ant-row css-dev-only-do-not-override-1rwa7y7 css-var-root"
             ref={null}
             style={
               Object {
-                "marginLeft": "-4px",
-                "marginRight": "-4px",
+                "marginInline": "-4px",
                 "rowGap": 8,
               }
             }
           >
             <div
-              className="ant-col ant-col-4 css-dev-only-do-not-override-mncuj7"
+              className="ant-col ant-col-4 css-dev-only-do-not-override-1rwa7y7 css-var-root"
               ref={null}
               style={
                 Object {
-                  "paddingLeft": "4px",
-                  "paddingRight": "4px",
+                  "paddingInline": "4px",
                   "textAlign": "right",
                 }
               }
             >
               <span
-                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+                onClick={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
                 ref={[Function]}
                 style={
                   Object {
+                    "--ant-typography-shimmer-motion-time": undefined,
+                    "--ant-typography-shimmer-wait-time": undefined,
                     "WebkitLineClamp": undefined,
                   }
                 }
@@ -1661,40 +1654,40 @@ Array [
               </span>
             </div>
             <div
-              className="ant-col ant-col-20 css-dev-only-do-not-override-mncuj7"
+              className="ant-col ant-col-20 css-dev-only-do-not-override-1rwa7y7 css-var-root"
               ref={null}
               style={
                 Object {
-                  "paddingLeft": "4px",
-                  "paddingRight": "4px",
+                  "paddingInline": "4px",
                 }
               }
             >
               <span
-                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+                className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+                onClick={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
                 ref={[Function]}
                 style={
                   Object {
+                    "--ant-typography-shimmer-motion-time": undefined,
+                    "--ant-typography-shimmer-wait-time": undefined,
                     "WebkitLineClamp": undefined,
                   }
                 }
               >
                 <div
-                  aria-describedby="test-id"
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
                   onPointerEnter={[Function]}
                   onPointerLeave={[Function]}
+                  onTouchStart={[Function]}
                   ref={[Function]}
                 >
                   <span
-                    className="ant-tag css-dev-only-do-not-override-mncuj7"
+                    className="ant-tag ant-tag-filled css-dev-only-do-not-override-1rwa7y7 css-var-root"
                     ref={null}
-                    style={
-                      Object {
-                        "backgroundColor": undefined,
-                      }
-                    }
+                    style={Object {}}
                   >
                     always-via:test
                   </span>
@@ -1713,11 +1706,10 @@ Array [
         }
       >
         <button
-          className="ant-btn css-dev-only-do-not-override-mncuj7 ant-btn-dashed ant-btn-color-default ant-btn-variant-dashed"
+          className="ant-btn css-dev-only-do-not-override-1rwa7y7 css-var-root ant-btn-dashed ant-btn-color-default ant-btn-variant-dashed"
           disabled={true}
           onClick={[Function]}
           ref={[Function]}
-          style={Object {}}
           type="button"
         >
           <span>
@@ -1727,7 +1719,7 @@ Array [
       </div>
     </div>
     <aside
-      className="ant-layout-sider ant-layout-sider-dark css-dev-only-do-not-override-mncuj7"
+      className="ant-layout-sider ant-layout-sider-dark css-dev-only-do-not-override-1rwa7y7 css-var-root"
       ref={null}
       style={
         Object {
@@ -1749,15 +1741,14 @@ Array [
           }
         >
           <button
-            aria-describedby="test-id"
-            className="ant-btn css-dev-only-do-not-override-mncuj7 ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+            className="ant-btn css-dev-only-do-not-override-1rwa7y7 css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
             disabled={false}
             onClick={[Function]}
-            onKeyDown={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
             onPointerEnter={[Function]}
             onPointerLeave={[Function]}
+            onTouchStart={[Function]}
             ref={[Function]}
             style={
               Object {
@@ -1769,7 +1760,6 @@ Array [
             <span
               className="ant-btn-icon"
               ref={null}
-              style={Object {}}
             >
               <span
                 aria-label="filter"
@@ -1803,7 +1793,7 @@ Array [
           </button>
         </div>
         <ul
-          className="ant-menu ant-menu-root ant-menu-inline ant-menu-light css-dev-only-do-not-override-mncuj7"
+          className="ant-menu ant-menu-root ant-menu-inline ant-menu-light css-dev-only-do-not-override-1rwa7y7 css-var-root ant-menu-css-var"
           data-menu-list={true}
           onKeyDown={[Function]}
           ref={
@@ -1820,7 +1810,7 @@ Array [
           tabIndex={0}
         >
           <div
-            className="ant-select ant-select-outlined ant-select-auto-complete css-dev-only-do-not-override-mncuj7 ant-select-single ant-select-customize-input ant-select-show-search"
+            className="ant-select ant-select-outlined ant-select-auto-complete ant-select-customize css-var-root ant-select-css-var css-dev-only-do-not-override-1rwa7y7 ant-select-single ant-select-customize-input ant-select-show-search"
             eventKey="tmp_key-0"
             onBlur={[Function]}
             onFocus={[Function]}
@@ -1841,120 +1831,90 @@ Array [
             warnKey={true}
           >
             <div
-              className="ant-select-selector"
-              onClick={[Function]}
-              onMouseDown={[Function]}
-              ref={
-                Object {
-                  "current": null,
-                }
-              }
+              className="ant-select-content"
+              style={Object {}}
             >
-              <span
-                className="ant-select-selection-wrap"
+              <div
+                className="ant-space-compact css-dev-only-do-not-override-1rwa7y7 ant-input-search css-var-root ant-select-input css-dev-only-do-not-override-1rwa7y7"
+                ref={
+                  Object {
+                    "current": null,
+                  }
+                }
+                style={
+                  Object {
+                    "--select-input-width": undefined,
+                  }
+                }
               >
-                <span
-                  className="ant-select-selection-search"
+                <input
+                  aria-autocomplete="list"
+                  aria-expanded={false}
+                  aria-haspopup="listbox"
+                  autoComplete="new-password"
+                  className="ant-input css-dev-only-do-not-override-1rwa7y7 ant-input-outlined css-var-root ant-input-css-var ant-input-compact-item ant-input-compact-first-item"
+                  disabled={false}
+                  id="test-id"
+                  onBlur={[Function]}
+                  onChange={[Function]}
+                  onCompositionEnd={[Function]}
+                  onCompositionStart={[Function]}
+                  onFocus={[Function]}
+                  onKeyDown={[Function]}
+                  onKeyUp={[Function]}
+                  onPaste={[Function]}
+                  placeholder="saved filter"
+                  readOnly={false}
+                  ref={
+                    Object {
+                      "current": null,
+                    }
+                  }
+                  role="combobox"
+                  style={Object {}}
+                  type="search"
+                  value=""
+                />
+                <button
+                  className="ant-btn css-dev-only-do-not-override-1rwa7y7 css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-btn-compact-item ant-btn-compact-last-item ant-input-search-btn"
+                  disabled={false}
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  ref={[Function]}
+                  type="button"
                 >
                   <span
-                    className="ant-input-group-wrapper ant-input-group-wrapper-outlined css-dev-only-do-not-override-mncuj7 ant-input-search ant-select-selection-search-input"
-                    ref={
-                      Object {
-                        "current": null,
-                      }
-                    }
-                    style={
-                      Object {
-                        "opacity": null,
-                      }
-                    }
+                    className="ant-btn-icon"
+                    ref={null}
                   >
                     <span
-                      className="ant-input-wrapper ant-input-group css-dev-only-do-not-override-mncuj7"
+                      aria-label="search"
+                      className="anticon anticon-search"
+                      ref={null}
+                      role="img"
                     >
-                      <input
-                        aria-autocomplete="list"
-                        aria-controls="rc_select_TEST_OR_SSR_list"
-                        aria-expanded={false}
-                        aria-haspopup="listbox"
-                        aria-owns="rc_select_TEST_OR_SSR_list"
-                        autoComplete="off"
-                        className="ant-input css-dev-only-do-not-override-mncuj7 ant-input-outlined"
-                        disabled={false}
-                        id="rc_select_TEST_OR_SSR"
-                        onBlur={[Function]}
-                        onChange={[Function]}
-                        onCompositionEnd={[Function]}
-                        onCompositionStart={[Function]}
-                        onFocus={[Function]}
-                        onKeyDown={[Function]}
-                        onKeyUp={[Function]}
-                        onMouseDown={[Function]}
-                        onPaste={[Function]}
-                        placeholder="saved filter"
-                        readOnly={false}
+                      <svg
+                        aria-hidden="true"
+                        data-icon="search"
+                        fill="currentColor"
+                        focusable="false"
+                        height="1em"
                         ref={
                           Object {
                             "current": null,
                           }
                         }
-                        role="combobox"
-                        type="search"
-                        unselectable={null}
-                        value=""
-                      />
-                      <span
-                        className="ant-input-group-addon"
+                        viewBox="64 64 896 896"
+                        width="1em"
                       >
-                        <button
-                          className="ant-btn css-dev-only-do-not-override-mncuj7 ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-input-search-button"
-                          disabled={false}
-                          onClick={[Function]}
-                          onMouseDown={[Function]}
-                          ref={[Function]}
-                          style={Object {}}
-                          type="button"
-                        >
-                          <span
-                            className="ant-btn-icon"
-                            ref={null}
-                            style={Object {}}
-                          >
-                            <span
-                              aria-label="search"
-                              className="anticon anticon-search"
-                              ref={null}
-                              role="img"
-                            >
-                              <svg
-                                aria-hidden="true"
-                                data-icon="search"
-                                fill="currentColor"
-                                focusable="false"
-                                height="1em"
-                                ref={
-                                  Object {
-                                    "current": null,
-                                  }
-                                }
-                                viewBox="64 64 896 896"
-                                width="1em"
-                              >
-                                <path
-                                  d="M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"
-                                />
-                              </svg>
-                            </span>
-                          </span>
-                        </button>
-                      </span>
+                        <path
+                          d="M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"
+                        />
+                      </svg>
                     </span>
                   </span>
-                </span>
-                <span
-                  className="ant-select-selection-placeholder"
-                />
-              </span>
+                </button>
+              </div>
             </div>
           </div>
           <li
@@ -1966,17 +1926,18 @@ Array [
             style={Object {}}
           >
             <div
-              aria-controls="rc-menu-uuid-test-tmp_key-1-popup"
+              aria-controls="rc-menu-uuid-test-id-tmp_key-1-popup"
               aria-expanded={false}
               aria-haspopup={true}
               className="ant-menu-submenu-title"
-              data-menu-id="rc-menu-uuid-test-tmp_key-1"
+              data-menu-id="rc-menu-uuid-test-id-tmp_key-1"
               onClick={[Function]}
               onFocus={[Function]}
               onMouseEnter={[Function]}
               onMouseLeave={[Function]}
               onPointerEnter={[Function]}
               onPointerLeave={[Function]}
+              onTouchStart={[Function]}
               ref={[Function]}
               role="menuitem"
               style={
@@ -1992,6 +1953,7 @@ Array [
                 className="anticon anticon-setting ant-menu-item-icon"
                 ref={null}
                 role="img"
+                style={Object {}}
               >
                 <svg
                   aria-hidden="true"
@@ -2031,12 +1993,12 @@ Array [
             style={Object {}}
           >
             <div
-              aria-controls="rc-menu-uuid-test-recents-popup"
+              aria-controls="rc-menu-uuid-test-id-recents-popup"
               aria-disabled={true}
               aria-expanded={true}
               aria-haspopup={true}
               className="ant-menu-submenu-title"
-              data-menu-id="rc-menu-uuid-test-recents"
+              data-menu-id="rc-menu-uuid-test-id-recents"
               onClick={[Function]}
               onFocus={[Function]}
               ref={[Function]}
@@ -2054,6 +2016,7 @@ Array [
                 className="anticon anticon-field-time ant-menu-item-icon"
                 ref={null}
                 role="img"
+                style={Object {}}
               >
                 <svg
                   aria-hidden="true"
@@ -2089,8 +2052,12 @@ Array [
             <ul
               className="ant-menu ant-menu-sub ant-menu-inline"
               data-menu-list={true}
-              id="rc-menu-uuid-test-recents-popup"
-              ref={[Function]}
+              id="rc-menu-uuid-test-id-recents-popup"
+              ref={
+                Object {
+                  "current": null,
+                }
+              }
               role="menu"
             />
           </li>
@@ -2104,7 +2071,7 @@ Array [
           }
         >
           <div
-            className="ant-select ant-select-outlined ant-select-auto-complete css-dev-only-do-not-override-mncuj7 ant-select-single ant-select-customize-input ant-select-show-search"
+            className="ant-select ant-select-outlined ant-select-auto-complete ant-select-customize css-var-root ant-select-css-var css-dev-only-do-not-override-1rwa7y7 ant-select-single ant-select-customize-input ant-select-show-search"
             eventKey="tmp_key-0"
             onBlur={[Function]}
             onFocus={[Function]}
@@ -2125,120 +2092,90 @@ Array [
             warnKey={true}
           >
             <div
-              className="ant-select-selector"
-              onClick={[Function]}
-              onMouseDown={[Function]}
-              ref={
-                Object {
-                  "current": null,
-                }
-              }
+              className="ant-select-content"
+              style={Object {}}
             >
-              <span
-                className="ant-select-selection-wrap"
+              <div
+                className="ant-space-compact css-dev-only-do-not-override-1rwa7y7 ant-input-search css-var-root ant-select-input css-dev-only-do-not-override-1rwa7y7"
+                ref={
+                  Object {
+                    "current": null,
+                  }
+                }
+                style={
+                  Object {
+                    "--select-input-width": undefined,
+                  }
+                }
               >
-                <span
-                  className="ant-select-selection-search"
+                <input
+                  aria-autocomplete="list"
+                  aria-expanded={false}
+                  aria-haspopup="listbox"
+                  autoComplete="new-password"
+                  className="ant-input css-dev-only-do-not-override-1rwa7y7 ant-input-outlined css-var-root ant-input-css-var ant-input-compact-item ant-input-compact-first-item"
+                  disabled={false}
+                  id="test-id"
+                  onBlur={[Function]}
+                  onChange={[Function]}
+                  onCompositionEnd={[Function]}
+                  onCompositionStart={[Function]}
+                  onFocus={[Function]}
+                  onKeyDown={[Function]}
+                  onKeyUp={[Function]}
+                  onPaste={[Function]}
+                  placeholder="saved filter"
+                  readOnly={false}
+                  ref={
+                    Object {
+                      "current": null,
+                    }
+                  }
+                  role="combobox"
+                  style={Object {}}
+                  type="search"
+                  value=""
+                />
+                <button
+                  className="ant-btn css-dev-only-do-not-override-1rwa7y7 css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-btn-compact-item ant-btn-compact-last-item ant-input-search-btn"
+                  disabled={false}
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  ref={[Function]}
+                  type="button"
                 >
                   <span
-                    className="ant-input-group-wrapper ant-input-group-wrapper-outlined css-dev-only-do-not-override-mncuj7 ant-input-search ant-select-selection-search-input"
-                    ref={
-                      Object {
-                        "current": null,
-                      }
-                    }
-                    style={
-                      Object {
-                        "opacity": null,
-                      }
-                    }
+                    className="ant-btn-icon"
+                    ref={null}
                   >
                     <span
-                      className="ant-input-wrapper ant-input-group css-dev-only-do-not-override-mncuj7"
+                      aria-label="search"
+                      className="anticon anticon-search"
+                      ref={null}
+                      role="img"
                     >
-                      <input
-                        aria-autocomplete="list"
-                        aria-controls="rc_select_TEST_OR_SSR_list"
-                        aria-expanded={false}
-                        aria-haspopup="listbox"
-                        aria-owns="rc_select_TEST_OR_SSR_list"
-                        autoComplete="off"
-                        className="ant-input css-dev-only-do-not-override-mncuj7 ant-input-outlined"
-                        disabled={false}
-                        id="rc_select_TEST_OR_SSR"
-                        onBlur={[Function]}
-                        onChange={[Function]}
-                        onCompositionEnd={[Function]}
-                        onCompositionStart={[Function]}
-                        onFocus={[Function]}
-                        onKeyDown={[Function]}
-                        onKeyUp={[Function]}
-                        onMouseDown={[Function]}
-                        onPaste={[Function]}
-                        placeholder="saved filter"
-                        readOnly={false}
+                      <svg
+                        aria-hidden="true"
+                        data-icon="search"
+                        fill="currentColor"
+                        focusable="false"
+                        height="1em"
                         ref={
                           Object {
                             "current": null,
                           }
                         }
-                        role="combobox"
-                        type="search"
-                        unselectable={null}
-                        value=""
-                      />
-                      <span
-                        className="ant-input-group-addon"
+                        viewBox="64 64 896 896"
+                        width="1em"
                       >
-                        <button
-                          className="ant-btn css-dev-only-do-not-override-mncuj7 ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-input-search-button"
-                          disabled={false}
-                          onClick={[Function]}
-                          onMouseDown={[Function]}
-                          ref={[Function]}
-                          style={Object {}}
-                          type="button"
-                        >
-                          <span
-                            className="ant-btn-icon"
-                            ref={null}
-                            style={Object {}}
-                          >
-                            <span
-                              aria-label="search"
-                              className="anticon anticon-search"
-                              ref={null}
-                              role="img"
-                            >
-                              <svg
-                                aria-hidden="true"
-                                data-icon="search"
-                                fill="currentColor"
-                                focusable="false"
-                                height="1em"
-                                ref={
-                                  Object {
-                                    "current": null,
-                                  }
-                                }
-                                viewBox="64 64 896 896"
-                                width="1em"
-                              >
-                                <path
-                                  d="M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"
-                                />
-                              </svg>
-                            </span>
-                          </span>
-                        </button>
-                      </span>
+                        <path
+                          d="M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"
+                        />
+                      </svg>
                     </span>
                   </span>
-                </span>
-                <span
-                  className="ant-select-selection-placeholder"
-                />
-              </span>
+                </button>
+              </div>
             </div>
           </div>
         </div>

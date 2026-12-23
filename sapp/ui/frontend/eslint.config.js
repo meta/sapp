@@ -7,10 +7,13 @@
  * @format
  */
 
+const {createRequire} = require('node:module');
 const js = require('@eslint/js');
 const globals = require('globals');
-const babelParser = require('@babel/eslint-parser');
 const reactPlugin = require('eslint-plugin-react');
+
+const eslintBabel = createRequire(require.resolve('./config/eslint-babel/package.json'));
+const babelParser = eslintBabel('@babel/eslint-parser');
 
 // Flow type globals that are used in the codebase
 const flowGlobals = {
@@ -61,8 +64,10 @@ module.exports = [
         requireConfigFile: false,
         babelOptions: {
           babelrc: false,
-          configFile: false,
-          presets: ['@babel/preset-react', '@babel/preset-flow'],
+          presets: [
+            eslintBabel.resolve('@babel/preset-react'),
+            eslintBabel.resolve('@babel/preset-flow'),
+          ],
         },
         ecmaFeatures: {
           jsx: true,

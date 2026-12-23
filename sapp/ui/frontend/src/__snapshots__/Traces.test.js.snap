@@ -3,7 +3,12 @@
 exports[`Renders traces 1`] = `
 Array [
   <nav
-    className="ant-breadcrumb css-dev-only-do-not-override-mncuj7"
+    className="ant-breadcrumb css-dev-only-do-not-override-1rwa7y7 css-var-root"
+    ref={
+      Object {
+        "current": null,
+      }
+    }
     style={
       Object {
         "margin": "16px 0",
@@ -56,7 +61,7 @@ Array [
     </ol>
   </nav>,
   <div
-    className="ant-card ant-card-bordered css-dev-only-do-not-override-mncuj7"
+    className="ant-card ant-card-bordered css-dev-only-do-not-override-1rwa7y7 css-var-root"
     ref={null}
     style={Object {}}
   >
@@ -65,11 +70,15 @@ Array [
       style={Object {}}
     >
       <div
-        className="ant-skeleton ant-skeleton-active css-dev-only-do-not-override-mncuj7"
-        style={Object {}}
+        className="ant-skeleton ant-skeleton-active css-dev-only-do-not-override-1rwa7y7 css-var-root"
+        ref={
+          Object {
+            "current": null,
+          }
+        }
       >
         <div
-          className="ant-skeleton-content"
+          className="ant-skeleton-section"
         >
           <h3
             className="ant-skeleton-title"
@@ -159,7 +168,7 @@ Array [
   </div>,
   <br />,
   <div
-    className="ant-card ant-card-bordered css-dev-only-do-not-override-mncuj7"
+    className="ant-card ant-card-bordered css-dev-only-do-not-override-1rwa7y7 css-var-root"
     ref={null}
     style={Object {}}
   >
@@ -168,11 +177,15 @@ Array [
       style={Object {}}
     >
       <div
-        className="ant-skeleton ant-skeleton-active css-dev-only-do-not-override-mncuj7"
-        style={Object {}}
+        className="ant-skeleton ant-skeleton-active css-dev-only-do-not-override-1rwa7y7 css-var-root"
+        ref={
+          Object {
+            "current": null,
+          }
+        }
       >
         <div
-          className="ant-skeleton-content"
+          className="ant-skeleton-section"
         >
           <h3
             className="ant-skeleton-title"
@@ -213,7 +226,7 @@ Array [
   </div>,
   <br />,
   <div
-    className="ant-card ant-card-bordered css-dev-only-do-not-override-mncuj7"
+    className="ant-card ant-card-bordered css-dev-only-do-not-override-1rwa7y7 css-var-root"
     ref={null}
     style={Object {}}
   >
@@ -222,11 +235,15 @@ Array [
       style={Object {}}
     >
       <div
-        className="ant-skeleton ant-skeleton-active css-dev-only-do-not-override-mncuj7"
-        style={Object {}}
+        className="ant-skeleton ant-skeleton-active css-dev-only-do-not-override-1rwa7y7 css-var-root"
+        ref={
+          Object {
+            "current": null,
+          }
+        }
       >
         <div
-          className="ant-skeleton-content"
+          className="ant-skeleton-section"
         >
           <h3
             className="ant-skeleton-title"
@@ -267,7 +284,7 @@ Array [
   </div>,
   <br />,
   <div
-    className="ant-card ant-card-bordered css-dev-only-do-not-override-mncuj7"
+    className="ant-card ant-card-bordered css-dev-only-do-not-override-1rwa7y7 css-var-root"
     ref={null}
     style={Object {}}
   >
@@ -276,11 +293,15 @@ Array [
       style={Object {}}
     >
       <div
-        className="ant-skeleton ant-skeleton-active css-dev-only-do-not-override-mncuj7"
-        style={Object {}}
+        className="ant-skeleton ant-skeleton-active css-dev-only-do-not-override-1rwa7y7 css-var-root"
+        ref={
+          Object {
+            "current": null,
+          }
+        }
       >
         <div
-          className="ant-skeleton-content"
+          className="ant-skeleton-section"
         >
           <h3
             className="ant-skeleton-title"
@@ -326,7 +347,12 @@ Array [
 exports[`Renders traces 2`] = `
 Array [
   <nav
-    className="ant-breadcrumb css-dev-only-do-not-override-mncuj7"
+    className="ant-breadcrumb css-dev-only-do-not-override-1rwa7y7 css-var-root"
+    ref={
+      Object {
+        "current": null,
+      }
+    }
     style={
       Object {
         "margin": "16px 0",
@@ -380,7 +406,7 @@ Array [
     </ol>
   </nav>,
   <div
-    className="ant-card ant-card-bordered ant-card-small css-dev-only-do-not-override-mncuj7"
+    className="ant-card ant-card-bordered ant-card-small css-dev-only-do-not-override-1rwa7y7 css-var-root"
     ref={null}
     style={Object {}}
   >
@@ -393,7 +419,6 @@ Array [
       >
         <div
           className="ant-card-head-title"
-          style={Object {}}
         >
           <span
             aria-label="fire"
@@ -434,32 +459,35 @@ Array [
       style={Object {}}
     >
       <div
-        className="ant-row css-dev-only-do-not-override-mncuj7"
+        className="ant-row css-dev-only-do-not-override-1rwa7y7 css-var-root"
         ref={null}
         style={
           Object {
-            "marginLeft": "-4px",
-            "marginRight": "-4px",
+            "marginInline": "-4px",
             "rowGap": 8,
           }
         }
       >
         <div
-          className="ant-col ant-col-4 css-dev-only-do-not-override-mncuj7"
+          className="ant-col ant-col-4 css-dev-only-do-not-override-1rwa7y7 css-var-root"
           ref={null}
           style={
             Object {
-              "paddingLeft": "4px",
-              "paddingRight": "4px",
+              "paddingInline": "4px",
               "textAlign": "right",
             }
           }
         >
           <span
-            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
             ref={[Function]}
             style={
               Object {
+                "--ant-typography-shimmer-motion-time": undefined,
+                "--ant-typography-shimmer-wait-time": undefined,
                 "WebkitLineClamp": undefined,
               }
             }
@@ -468,34 +496,41 @@ Array [
           </span>
         </div>
         <div
-          className="ant-col ant-col-20 css-dev-only-do-not-override-mncuj7"
+          className="ant-col ant-col-20 css-dev-only-do-not-override-1rwa7y7 css-var-root"
           ref={null}
           style={
             Object {
-              "paddingLeft": "4px",
-              "paddingRight": "4px",
+              "paddingInline": "4px",
             }
           }
         >
           <span
-            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
             ref={[Function]}
             style={
               Object {
+                "--ant-typography-shimmer-motion-time": undefined,
+                "--ant-typography-shimmer-wait-time": undefined,
                 "WebkitLineClamp": undefined,
               }
             }
           >
             <span
-              aria-describedby="test-id"
-              className="ant-typography css-dev-only-do-not-override-mncuj7"
+              className="ant-typography css-dev-only-do-not-override-1rwa7y7 css-var-root"
+              onClick={[Function]}
               onMouseEnter={[Function]}
               onMouseLeave={[Function]}
               onPointerEnter={[Function]}
               onPointerLeave={[Function]}
+              onTouchStart={[Function]}
               ref={[Function]}
               style={
                 Object {
+                  "--ant-typography-shimmer-motion-time": undefined,
+                  "--ant-typography-shimmer-wait-time": undefined,
                   "WebkitLineClamp": undefined,
                 }
               }
@@ -509,32 +544,35 @@ Array [
         </div>
       </div>
       <div
-        className="ant-row css-dev-only-do-not-override-mncuj7"
+        className="ant-row css-dev-only-do-not-override-1rwa7y7 css-var-root"
         ref={null}
         style={
           Object {
-            "marginLeft": "-4px",
-            "marginRight": "-4px",
+            "marginInline": "-4px",
             "rowGap": 8,
           }
         }
       >
         <div
-          className="ant-col ant-col-4 css-dev-only-do-not-override-mncuj7"
+          className="ant-col ant-col-4 css-dev-only-do-not-override-1rwa7y7 css-var-root"
           ref={null}
           style={
             Object {
-              "paddingLeft": "4px",
-              "paddingRight": "4px",
+              "paddingInline": "4px",
               "textAlign": "right",
             }
           }
         >
           <span
-            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
             ref={[Function]}
             style={
               Object {
+                "--ant-typography-shimmer-motion-time": undefined,
+                "--ant-typography-shimmer-wait-time": undefined,
                 "WebkitLineClamp": undefined,
               }
             }
@@ -543,20 +581,24 @@ Array [
           </span>
         </div>
         <div
-          className="ant-col ant-col-20 css-dev-only-do-not-override-mncuj7"
+          className="ant-col ant-col-20 css-dev-only-do-not-override-1rwa7y7 css-var-root"
           ref={null}
           style={
             Object {
-              "paddingLeft": "4px",
-              "paddingRight": "4px",
+              "paddingInline": "4px",
             }
           }
         >
           <span
-            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
             ref={[Function]}
             style={
               Object {
+                "--ant-typography-shimmer-motion-time": undefined,
+                "--ant-typography-shimmer-wait-time": undefined,
                 "WebkitLineClamp": undefined,
               }
             }
@@ -566,32 +608,35 @@ Array [
         </div>
       </div>
       <div
-        className="ant-row css-dev-only-do-not-override-mncuj7"
+        className="ant-row css-dev-only-do-not-override-1rwa7y7 css-var-root"
         ref={null}
         style={
           Object {
-            "marginLeft": "-4px",
-            "marginRight": "-4px",
+            "marginInline": "-4px",
             "rowGap": 8,
           }
         }
       >
         <div
-          className="ant-col ant-col-4 css-dev-only-do-not-override-mncuj7"
+          className="ant-col ant-col-4 css-dev-only-do-not-override-1rwa7y7 css-var-root"
           ref={null}
           style={
             Object {
-              "paddingLeft": "4px",
-              "paddingRight": "4px",
+              "paddingInline": "4px",
               "textAlign": "right",
             }
           }
         >
           <span
-            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
             ref={[Function]}
             style={
               Object {
+                "--ant-typography-shimmer-motion-time": undefined,
+                "--ant-typography-shimmer-wait-time": undefined,
                 "WebkitLineClamp": undefined,
               }
             }
@@ -600,34 +645,38 @@ Array [
           </span>
         </div>
         <div
-          className="ant-col ant-col-20 css-dev-only-do-not-override-mncuj7"
+          className="ant-col ant-col-20 css-dev-only-do-not-override-1rwa7y7 css-var-root"
           ref={null}
           style={
             Object {
-              "paddingLeft": "4px",
-              "paddingRight": "4px",
+              "paddingInline": "4px",
             }
           }
         >
           <span
-            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
             ref={[Function]}
             style={
               Object {
+                "--ant-typography-shimmer-motion-time": undefined,
+                "--ant-typography-shimmer-wait-time": undefined,
                 "WebkitLineClamp": undefined,
               }
             }
           >
             <span
-              aria-describedby="test-id"
               onMouseEnter={[Function]}
               onMouseLeave={[Function]}
               onPointerEnter={[Function]}
               onPointerLeave={[Function]}
+              onTouchStart={[Function]}
               ref={[Function]}
             >
               <div
-                className="ant-select ant-select-sm ant-select-outlined css-dev-only-do-not-override-mncuj7 ant-select-single ant-select-show-arrow"
+                className="ant-select ant-select-sm ant-select-outlined css-var-root ant-select-css-var css-dev-only-do-not-override-1rwa7y7 ant-select-single ant-select-show-arrow"
                 onBlur={[Function]}
                 onFocus={[Function]}
                 onKeyDown={[Function]}
@@ -645,78 +694,47 @@ Array [
                 }
               >
                 <div
-                  className="ant-select-selector"
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  ref={
-                    Object {
-                      "current": null,
-                    }
-                  }
+                  className="ant-select-content ant-select-content-has-value"
+                  title="Uncategorized"
                 >
-                  <span
-                    className="ant-select-selection-wrap"
-                  >
-                    <span
-                      className="ant-select-selection-search"
-                    >
-                      <input
-                        aria-autocomplete="list"
-                        aria-controls="rc_select_TEST_OR_SSR_list"
-                        aria-expanded={false}
-                        aria-haspopup="listbox"
-                        aria-owns="rc_select_TEST_OR_SSR_list"
-                        autoComplete="off"
-                        className="ant-select-selection-search-input"
-                        disabled={false}
-                        id="rc_select_TEST_OR_SSR"
-                        onBlur={[Function]}
-                        onChange={[Function]}
-                        onCompositionEnd={[Function]}
-                        onCompositionStart={[Function]}
-                        onKeyDown={[Function]}
-                        onMouseDown={[Function]}
-                        onPaste={[Function]}
-                        readOnly={true}
-                        ref={
-                          Object {
-                            "current": null,
-                          }
-                        }
-                        role="combobox"
-                        style={
-                          Object {
-                            "opacity": 0,
-                          }
-                        }
-                        type="search"
-                        unselectable="on"
-                        value=""
-                      />
-                    </span>
-                    <span
-                      className="ant-select-selection-item"
-                      title="Uncategorized"
-                    >
-                      Uncategorized
-                    </span>
-                  </span>
+                  Uncategorized
+                  <input
+                    aria-autocomplete="list"
+                    aria-expanded={false}
+                    aria-haspopup="listbox"
+                    autoComplete="new-password"
+                    className="ant-select-input"
+                    disabled={false}
+                    id="test-id"
+                    onBlur={[Function]}
+                    onChange={[Function]}
+                    onCompositionEnd={[Function]}
+                    onCompositionStart={[Function]}
+                    onKeyDown={[Function]}
+                    onPaste={[Function]}
+                    readOnly={true}
+                    ref={
+                      Object {
+                        "current": null,
+                      }
+                    }
+                    role="combobox"
+                    style={
+                      Object {
+                        "--select-input-width": undefined,
+                      }
+                    }
+                    type="text"
+                    value=""
+                  />
                 </div>
-                <span
-                  aria-hidden={true}
-                  className="ant-select-arrow"
-                  onMouseDown={[Function]}
-                  style={
-                    Object {
-                      "WebkitUserSelect": "none",
-                      "userSelect": "none",
-                    }
-                  }
-                  unselectable="on"
+                <div
+                  className="ant-select-suffix"
                 >
                   <span
+                    aria-hidden="true"
                     aria-label="down"
-                    className="anticon anticon-down ant-select-suffix"
+                    className="anticon anticon-down"
                     ref={null}
                     role="img"
                   >
@@ -739,39 +757,42 @@ Array [
                       />
                     </svg>
                   </span>
-                </span>
+                </div>
               </div>
             </span>
           </span>
         </div>
       </div>
       <div
-        className="ant-row css-dev-only-do-not-override-mncuj7"
+        className="ant-row css-dev-only-do-not-override-1rwa7y7 css-var-root"
         ref={null}
         style={
           Object {
-            "marginLeft": "-4px",
-            "marginRight": "-4px",
+            "marginInline": "-4px",
             "rowGap": 8,
           }
         }
       >
         <div
-          className="ant-col ant-col-4 css-dev-only-do-not-override-mncuj7"
+          className="ant-col ant-col-4 css-dev-only-do-not-override-1rwa7y7 css-var-root"
           ref={null}
           style={
             Object {
-              "paddingLeft": "4px",
-              "paddingRight": "4px",
+              "paddingInline": "4px",
               "textAlign": "right",
             }
           }
         >
           <span
-            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
             ref={[Function]}
             style={
               Object {
+                "--ant-typography-shimmer-motion-time": undefined,
+                "--ant-typography-shimmer-wait-time": undefined,
                 "WebkitLineClamp": undefined,
               }
             }
@@ -780,29 +801,38 @@ Array [
           </span>
         </div>
         <div
-          className="ant-col ant-col-20 css-dev-only-do-not-override-mncuj7"
+          className="ant-col ant-col-20 css-dev-only-do-not-override-1rwa7y7 css-var-root"
           ref={null}
           style={
             Object {
-              "paddingLeft": "4px",
-              "paddingRight": "4px",
+              "paddingInline": "4px",
             }
           }
         >
           <span
-            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
             ref={[Function]}
             style={
               Object {
+                "--ant-typography-shimmer-motion-time": undefined,
+                "--ant-typography-shimmer-wait-time": undefined,
                 "WebkitLineClamp": undefined,
               }
             }
           >
             <span
-              className="ant-typography css-dev-only-do-not-override-mncuj7"
+              className="ant-typography css-dev-only-do-not-override-1rwa7y7 css-var-root"
+              onClick={[Function]}
+              onMouseEnter={[Function]}
+              onMouseLeave={[Function]}
               ref={[Function]}
               style={
                 Object {
+                  "--ant-typography-shimmer-motion-time": undefined,
+                  "--ant-typography-shimmer-wait-time": undefined,
                   "WebkitLineClamp": undefined,
                 }
               }
@@ -815,32 +845,35 @@ Array [
         </div>
       </div>
       <div
-        className="ant-row css-dev-only-do-not-override-mncuj7"
+        className="ant-row css-dev-only-do-not-override-1rwa7y7 css-var-root"
         ref={null}
         style={
           Object {
-            "marginLeft": "-4px",
-            "marginRight": "-4px",
+            "marginInline": "-4px",
             "rowGap": 8,
           }
         }
       >
         <div
-          className="ant-col ant-col-4 css-dev-only-do-not-override-mncuj7"
+          className="ant-col ant-col-4 css-dev-only-do-not-override-1rwa7y7 css-var-root"
           ref={null}
           style={
             Object {
-              "paddingLeft": "4px",
-              "paddingRight": "4px",
+              "paddingInline": "4px",
               "textAlign": "right",
             }
           }
         >
           <span
-            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
             ref={[Function]}
             style={
               Object {
+                "--ant-typography-shimmer-motion-time": undefined,
+                "--ant-typography-shimmer-wait-time": undefined,
                 "WebkitLineClamp": undefined,
               }
             }
@@ -849,34 +882,41 @@ Array [
           </span>
         </div>
         <div
-          className="ant-col ant-col-20 css-dev-only-do-not-override-mncuj7"
+          className="ant-col ant-col-20 css-dev-only-do-not-override-1rwa7y7 css-var-root"
           ref={null}
           style={
             Object {
-              "paddingLeft": "4px",
-              "paddingRight": "4px",
+              "paddingInline": "4px",
             }
           }
         >
           <span
-            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
             ref={[Function]}
             style={
               Object {
+                "--ant-typography-shimmer-motion-time": undefined,
+                "--ant-typography-shimmer-wait-time": undefined,
                 "WebkitLineClamp": undefined,
               }
             }
           >
             <span
-              aria-describedby="test-id"
-              className="ant-typography css-dev-only-do-not-override-mncuj7"
+              className="ant-typography css-dev-only-do-not-override-1rwa7y7 css-var-root"
+              onClick={[Function]}
               onMouseEnter={[Function]}
               onMouseLeave={[Function]}
               onPointerEnter={[Function]}
               onPointerLeave={[Function]}
+              onTouchStart={[Function]}
               ref={[Function]}
               style={
                 Object {
+                  "--ant-typography-shimmer-motion-time": undefined,
+                  "--ant-typography-shimmer-wait-time": undefined,
                   "WebkitLineClamp": undefined,
                   "wordBreak": "break-all",
                 }
@@ -890,32 +930,35 @@ Array [
         </div>
       </div>
       <div
-        className="ant-row css-dev-only-do-not-override-mncuj7"
+        className="ant-row css-dev-only-do-not-override-1rwa7y7 css-var-root"
         ref={null}
         style={
           Object {
-            "marginLeft": "-4px",
-            "marginRight": "-4px",
+            "marginInline": "-4px",
             "rowGap": 8,
           }
         }
       >
         <div
-          className="ant-col ant-col-4 css-dev-only-do-not-override-mncuj7"
+          className="ant-col ant-col-4 css-dev-only-do-not-override-1rwa7y7 css-var-root"
           ref={null}
           style={
             Object {
-              "paddingLeft": "4px",
-              "paddingRight": "4px",
+              "paddingInline": "4px",
               "textAlign": "right",
             }
           }
         >
           <span
-            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
             ref={[Function]}
             style={
               Object {
+                "--ant-typography-shimmer-motion-time": undefined,
+                "--ant-typography-shimmer-wait-time": undefined,
                 "WebkitLineClamp": undefined,
               }
             }
@@ -924,32 +967,35 @@ Array [
           </span>
         </div>
         <div
-          className="ant-col ant-col-20 css-dev-only-do-not-override-mncuj7"
+          className="ant-col ant-col-20 css-dev-only-do-not-override-1rwa7y7 css-var-root"
           ref={null}
           style={
             Object {
-              "paddingLeft": "4px",
-              "paddingRight": "4px",
+              "paddingInline": "4px",
             }
           }
         >
           <span
-            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
             ref={[Function]}
             style={
               Object {
+                "--ant-typography-shimmer-motion-time": undefined,
+                "--ant-typography-shimmer-wait-time": undefined,
                 "WebkitLineClamp": undefined,
               }
             }
           >
             <span
-              aria-describedby="test-id"
               aria-label="code"
               className="anticon anticon-code"
               onClick={[Function]}
-              onKeyDown={[Function]}
               onMouseEnter={[Function]}
               onMouseLeave={[Function]}
+              onTouchStart={[Function]}
               ref={[Function]}
               role="img"
               tabIndex={-1}
@@ -984,15 +1030,18 @@ Array [
             </span>
              
             <span
-              aria-describedby="test-id"
-              className="ant-typography css-dev-only-do-not-override-mncuj7"
+              className="ant-typography css-dev-only-do-not-override-1rwa7y7 css-var-root"
+              onClick={[Function]}
               onMouseEnter={[Function]}
               onMouseLeave={[Function]}
               onPointerEnter={[Function]}
               onPointerLeave={[Function]}
+              onTouchStart={[Function]}
               ref={[Function]}
               style={
                 Object {
+                  "--ant-typography-shimmer-motion-time": undefined,
+                  "--ant-typography-shimmer-wait-time": undefined,
                   "WebkitLineClamp": undefined,
                   "wordBreak": "break-all",
                 }
@@ -1006,32 +1055,35 @@ Array [
         </div>
       </div>
       <div
-        className="ant-row css-dev-only-do-not-override-mncuj7"
+        className="ant-row css-dev-only-do-not-override-1rwa7y7 css-var-root"
         ref={null}
         style={
           Object {
-            "marginLeft": "-4px",
-            "marginRight": "-4px",
+            "marginInline": "-4px",
             "rowGap": 8,
           }
         }
       >
         <div
-          className="ant-col ant-col-4 css-dev-only-do-not-override-mncuj7"
+          className="ant-col ant-col-4 css-dev-only-do-not-override-1rwa7y7 css-var-root"
           ref={null}
           style={
             Object {
-              "paddingLeft": "4px",
-              "paddingRight": "4px",
+              "paddingInline": "4px",
               "textAlign": "right",
             }
           }
         >
           <span
-            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
             ref={[Function]}
             style={
               Object {
+                "--ant-typography-shimmer-motion-time": undefined,
+                "--ant-typography-shimmer-wait-time": undefined,
                 "WebkitLineClamp": undefined,
               }
             }
@@ -1040,40 +1092,40 @@ Array [
           </span>
         </div>
         <div
-          className="ant-col ant-col-20 css-dev-only-do-not-override-mncuj7"
+          className="ant-col ant-col-20 css-dev-only-do-not-override-1rwa7y7 css-var-root"
           ref={null}
           style={
             Object {
-              "paddingLeft": "4px",
-              "paddingRight": "4px",
+              "paddingInline": "4px",
             }
           }
         >
           <span
-            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
             ref={[Function]}
             style={
               Object {
+                "--ant-typography-shimmer-motion-time": undefined,
+                "--ant-typography-shimmer-wait-time": undefined,
                 "WebkitLineClamp": undefined,
               }
             }
           >
             <span
-              aria-describedby="test-id"
               onMouseEnter={[Function]}
               onMouseLeave={[Function]}
               onPointerEnter={[Function]}
               onPointerLeave={[Function]}
+              onTouchStart={[Function]}
               ref={[Function]}
             >
               <span
-                className="ant-tag ant-tag-green css-dev-only-do-not-override-mncuj7"
+                className="ant-tag ant-tag-filled ant-tag-green css-dev-only-do-not-override-1rwa7y7 css-var-root"
                 ref={null}
-                style={
-                  Object {
-                    "backgroundColor": undefined,
-                  }
-                }
+                style={Object {}}
               >
                 TestSource
               </span>
@@ -1082,15 +1134,18 @@ Array [
             at
              
             <span
-              aria-describedby="test-id"
-              className="ant-typography css-dev-only-do-not-override-mncuj7"
+              className="ant-typography css-dev-only-do-not-override-1rwa7y7 css-var-root"
+              onClick={[Function]}
               onMouseEnter={[Function]}
               onMouseLeave={[Function]}
               onPointerEnter={[Function]}
               onPointerLeave={[Function]}
+              onTouchStart={[Function]}
               ref={[Function]}
               style={
                 Object {
+                  "--ant-typography-shimmer-motion-time": undefined,
+                  "--ant-typography-shimmer-wait-time": undefined,
                   "WebkitLineClamp": undefined,
                 }
               }
@@ -1103,11 +1158,11 @@ Array [
             </span>
             <br />
             <div
-              aria-describedby="test-id"
               onMouseEnter={[Function]}
               onMouseLeave={[Function]}
               onPointerEnter={[Function]}
               onPointerLeave={[Function]}
+              onTouchStart={[Function]}
               ref={[Function]}
               style={
                 Object {
@@ -1116,13 +1171,9 @@ Array [
               }
             >
               <span
-                className="ant-tag css-dev-only-do-not-override-mncuj7"
+                className="ant-tag ant-tag-filled css-dev-only-do-not-override-1rwa7y7 css-var-root"
                 ref={null}
-                style={
-                  Object {
-                    "backgroundColor": undefined,
-                  }
-                }
+                style={Object {}}
               >
                 TestSource
               </span>
@@ -1131,32 +1182,35 @@ Array [
         </div>
       </div>
       <div
-        className="ant-row css-dev-only-do-not-override-mncuj7"
+        className="ant-row css-dev-only-do-not-override-1rwa7y7 css-var-root"
         ref={null}
         style={
           Object {
-            "marginLeft": "-4px",
-            "marginRight": "-4px",
+            "marginInline": "-4px",
             "rowGap": 8,
           }
         }
       >
         <div
-          className="ant-col ant-col-4 css-dev-only-do-not-override-mncuj7"
+          className="ant-col ant-col-4 css-dev-only-do-not-override-1rwa7y7 css-var-root"
           ref={null}
           style={
             Object {
-              "paddingLeft": "4px",
-              "paddingRight": "4px",
+              "paddingInline": "4px",
               "textAlign": "right",
             }
           }
         >
           <span
-            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
             ref={[Function]}
             style={
               Object {
+                "--ant-typography-shimmer-motion-time": undefined,
+                "--ant-typography-shimmer-wait-time": undefined,
                 "WebkitLineClamp": undefined,
               }
             }
@@ -1165,40 +1219,40 @@ Array [
           </span>
         </div>
         <div
-          className="ant-col ant-col-20 css-dev-only-do-not-override-mncuj7"
+          className="ant-col ant-col-20 css-dev-only-do-not-override-1rwa7y7 css-var-root"
           ref={null}
           style={
             Object {
-              "paddingLeft": "4px",
-              "paddingRight": "4px",
+              "paddingInline": "4px",
             }
           }
         >
           <span
-            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
             ref={[Function]}
             style={
               Object {
+                "--ant-typography-shimmer-motion-time": undefined,
+                "--ant-typography-shimmer-wait-time": undefined,
                 "WebkitLineClamp": undefined,
               }
             }
           >
             <span
-              aria-describedby="test-id"
               onMouseEnter={[Function]}
               onMouseLeave={[Function]}
               onPointerEnter={[Function]}
               onPointerLeave={[Function]}
+              onTouchStart={[Function]}
               ref={[Function]}
             >
               <span
-                className="ant-tag ant-tag-red css-dev-only-do-not-override-mncuj7"
+                className="ant-tag ant-tag-filled ant-tag-red css-dev-only-do-not-override-1rwa7y7 css-var-root"
                 ref={null}
-                style={
-                  Object {
-                    "backgroundColor": undefined,
-                  }
-                }
+                style={Object {}}
               >
                 TestSink
               </span>
@@ -1207,15 +1261,18 @@ Array [
             at
              
             <span
-              aria-describedby="test-id"
-              className="ant-typography css-dev-only-do-not-override-mncuj7"
+              className="ant-typography css-dev-only-do-not-override-1rwa7y7 css-var-root"
+              onClick={[Function]}
               onMouseEnter={[Function]}
               onMouseLeave={[Function]}
               onPointerEnter={[Function]}
               onPointerLeave={[Function]}
+              onTouchStart={[Function]}
               ref={[Function]}
               style={
                 Object {
+                  "--ant-typography-shimmer-motion-time": undefined,
+                  "--ant-typography-shimmer-wait-time": undefined,
                   "WebkitLineClamp": undefined,
                 }
               }
@@ -1228,11 +1285,11 @@ Array [
             </span>
             <br />
             <div
-              aria-describedby="test-id"
               onMouseEnter={[Function]}
               onMouseLeave={[Function]}
               onPointerEnter={[Function]}
               onPointerLeave={[Function]}
+              onTouchStart={[Function]}
               ref={[Function]}
               style={
                 Object {
@@ -1241,13 +1298,9 @@ Array [
               }
             >
               <span
-                className="ant-tag css-dev-only-do-not-override-mncuj7"
+                className="ant-tag ant-tag-filled css-dev-only-do-not-override-1rwa7y7 css-var-root"
                 ref={null}
-                style={
-                  Object {
-                    "backgroundColor": undefined,
-                  }
-                }
+                style={Object {}}
               >
                 TestSink
               </span>
@@ -1256,32 +1309,35 @@ Array [
         </div>
       </div>
       <div
-        className="ant-row css-dev-only-do-not-override-mncuj7"
+        className="ant-row css-dev-only-do-not-override-1rwa7y7 css-var-root"
         ref={null}
         style={
           Object {
-            "marginLeft": "-4px",
-            "marginRight": "-4px",
+            "marginInline": "-4px",
             "rowGap": 8,
           }
         }
       >
         <div
-          className="ant-col ant-col-4 css-dev-only-do-not-override-mncuj7"
+          className="ant-col ant-col-4 css-dev-only-do-not-override-1rwa7y7 css-var-root"
           ref={null}
           style={
             Object {
-              "paddingLeft": "4px",
-              "paddingRight": "4px",
+              "paddingInline": "4px",
               "textAlign": "right",
             }
           }
         >
           <span
-            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
             ref={[Function]}
             style={
               Object {
+                "--ant-typography-shimmer-motion-time": undefined,
+                "--ant-typography-shimmer-wait-time": undefined,
                 "WebkitLineClamp": undefined,
               }
             }
@@ -1290,40 +1346,40 @@ Array [
           </span>
         </div>
         <div
-          className="ant-col ant-col-20 css-dev-only-do-not-override-mncuj7"
+          className="ant-col ant-col-20 css-dev-only-do-not-override-1rwa7y7 css-var-root"
           ref={null}
           style={
             Object {
-              "paddingLeft": "4px",
-              "paddingRight": "4px",
+              "paddingInline": "4px",
             }
           }
         >
           <span
-            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
             ref={[Function]}
             style={
               Object {
+                "--ant-typography-shimmer-motion-time": undefined,
+                "--ant-typography-shimmer-wait-time": undefined,
                 "WebkitLineClamp": undefined,
               }
             }
           >
             <div
-              aria-describedby="test-id"
               onMouseEnter={[Function]}
               onMouseLeave={[Function]}
               onPointerEnter={[Function]}
               onPointerLeave={[Function]}
+              onTouchStart={[Function]}
               ref={[Function]}
             >
               <span
-                className="ant-tag css-dev-only-do-not-override-mncuj7"
+                className="ant-tag ant-tag-filled css-dev-only-do-not-override-1rwa7y7 css-var-root"
                 ref={null}
-                style={
-                  Object {
-                    "backgroundColor": undefined,
-                  }
-                }
+                style={Object {}}
               >
                 always-via:test
               </span>
@@ -1332,32 +1388,35 @@ Array [
         </div>
       </div>
       <div
-        className="ant-row css-dev-only-do-not-override-mncuj7"
+        className="ant-row css-dev-only-do-not-override-1rwa7y7 css-var-root"
         ref={null}
         style={
           Object {
-            "marginLeft": "-4px",
-            "marginRight": "-4px",
+            "marginInline": "-4px",
             "rowGap": 8,
           }
         }
       >
         <div
-          className="ant-col ant-col-4 css-dev-only-do-not-override-mncuj7"
+          className="ant-col ant-col-4 css-dev-only-do-not-override-1rwa7y7 css-var-root"
           ref={null}
           style={
             Object {
-              "paddingLeft": "4px",
-              "paddingRight": "4px",
+              "paddingInline": "4px",
               "textAlign": "right",
             }
           }
         >
           <span
-            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
             ref={[Function]}
             style={
               Object {
+                "--ant-typography-shimmer-motion-time": undefined,
+                "--ant-typography-shimmer-wait-time": undefined,
                 "WebkitLineClamp": undefined,
               }
             }
@@ -1366,33 +1425,33 @@ Array [
           </span>
         </div>
         <div
-          className="ant-col ant-col-20 css-dev-only-do-not-override-mncuj7"
+          className="ant-col ant-col-20 css-dev-only-do-not-override-1rwa7y7 css-var-root"
           ref={null}
           style={
             Object {
-              "paddingLeft": "4px",
-              "paddingRight": "4px",
+              "paddingInline": "4px",
             }
           }
         >
           <span
-            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-mncuj7"
+            className="ant-typography ant-typography-secondary css-dev-only-do-not-override-1rwa7y7 css-var-root"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
             ref={[Function]}
             style={
               Object {
+                "--ant-typography-shimmer-motion-time": undefined,
+                "--ant-typography-shimmer-wait-time": undefined,
                 "WebkitLineClamp": undefined,
               }
             }
           >
             <div>
               <span
-                className="ant-tag css-dev-only-do-not-override-mncuj7"
+                className="ant-tag ant-tag-filled css-dev-only-do-not-override-1rwa7y7 css-var-root"
                 ref={null}
-                style={
-                  Object {
-                    "backgroundColor": undefined,
-                  }
-                }
+                style={Object {}}
               >
                 Issue 2 (0.75)
               </span>
@@ -1404,7 +1463,7 @@ Array [
   </div>,
   <br />,
   <div
-    className="ant-card ant-card-bordered css-dev-only-do-not-override-mncuj7"
+    className="ant-card ant-card-bordered css-dev-only-do-not-override-1rwa7y7 css-var-root"
     ref={null}
     style={Object {}}
   >
@@ -1413,10 +1472,15 @@ Array [
       style={Object {}}
     >
       <span
-        className="ant-typography css-dev-only-do-not-override-mncuj7"
+        className="ant-typography css-dev-only-do-not-override-1rwa7y7 css-var-root"
+        onClick={[Function]}
+        onMouseEnter={[Function]}
+        onMouseLeave={[Function]}
         ref={[Function]}
         style={
           Object {
+            "--ant-typography-shimmer-motion-time": undefined,
+            "--ant-typography-shimmer-wait-time": undefined,
             "WebkitLineClamp": undefined,
           }
         }
@@ -1454,13 +1518,9 @@ Array [
         Data of 
         type 
         <span
-          className="ant-tag ant-tag-green css-dev-only-do-not-override-mncuj7"
+          className="ant-tag ant-tag-filled ant-tag-green css-dev-only-do-not-override-1rwa7y7 css-var-root"
           ref={null}
-          style={
-            Object {
-              "backgroundColor": undefined,
-            }
-          }
+          style={Object {}}
         >
           TestSource
         </span>
@@ -1470,15 +1530,18 @@ Array [
         </i>
          
         <span
-          aria-describedby="test-id"
-          className="ant-typography css-dev-only-do-not-override-mncuj7"
+          className="ant-typography css-dev-only-do-not-override-1rwa7y7 css-var-root"
+          onClick={[Function]}
           onMouseEnter={[Function]}
           onMouseLeave={[Function]}
           onPointerEnter={[Function]}
           onPointerLeave={[Function]}
+          onTouchStart={[Function]}
           ref={[Function]}
           style={
             Object {
+              "--ant-typography-shimmer-motion-time": undefined,
+              "--ant-typography-shimmer-wait-time": undefined,
               "WebkitLineClamp": undefined,
               "wordBreak": "break-all",
             }
@@ -1491,15 +1554,18 @@ Array [
          
         in 
         <span
-          aria-describedby="test-id"
-          className="ant-typography css-dev-only-do-not-override-mncuj7"
+          className="ant-typography css-dev-only-do-not-override-1rwa7y7 css-var-root"
+          onClick={[Function]}
           onMouseEnter={[Function]}
           onMouseLeave={[Function]}
           onPointerEnter={[Function]}
           onPointerLeave={[Function]}
+          onTouchStart={[Function]}
           ref={[Function]}
           style={
             Object {
+              "--ant-typography-shimmer-motion-time": undefined,
+              "--ant-typography-shimmer-wait-time": undefined,
               "WebkitLineClamp": undefined,
               "wordBreak": "break-all",
             }
@@ -1512,10 +1578,18 @@ Array [
         .
       </span>
       <div
-        className="ant-divider css-dev-only-do-not-override-mncuj7 ant-divider-horizontal ant-divider-with-text ant-divider-with-text-center ant-divider-plain"
+        className="ant-divider css-dev-only-do-not-override-1rwa7y7 css-var-root ant-divider-horizontal ant-divider-with-text ant-divider-with-text-center ant-divider-plain"
+        ref={
+          Object {
+            "current": null,
+          }
+        }
         role="separator"
         style={Object {}}
       >
+        <div
+          className="ant-divider-rail ant-divider-rail-start"
+        />
         <span
           className="ant-divider-inner-text"
           style={
@@ -1527,27 +1601,28 @@ Array [
         >
           Traces
         </span>
+        <div
+          className="ant-divider-rail ant-divider-rail-end"
+        />
       </div>
       <div
         class="source-menu"
       >
         <button
-          aria-describedby="test-id"
-          className="ant-btn css-dev-only-do-not-override-mncuj7 ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+          className="ant-btn css-dev-only-do-not-override-1rwa7y7 css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
           disabled={true}
           onClick={[Function]}
           onMouseEnter={[Function]}
           onMouseLeave={[Function]}
           onPointerEnter={[Function]}
           onPointerLeave={[Function]}
+          onTouchStart={[Function]}
           ref={[Function]}
-          style={Object {}}
           type="button"
         >
           <span
             className="ant-btn-icon"
             ref={null}
-            style={Object {}}
           >
             <span
               aria-label="edit"
@@ -1577,22 +1652,20 @@ Array [
           </span>
         </button>
         <button
-          aria-describedby="test-id"
-          className="ant-btn css-dev-only-do-not-override-mncuj7 ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+          className="ant-btn css-dev-only-do-not-override-1rwa7y7 css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
           disabled={false}
           onClick={[Function]}
           onMouseEnter={[Function]}
           onMouseLeave={[Function]}
           onPointerEnter={[Function]}
           onPointerLeave={[Function]}
+          onTouchStart={[Function]}
           ref={[Function]}
-          style={Object {}}
           type="button"
         >
           <span
             className="ant-btn-icon"
             ref={null}
-            style={Object {}}
           >
             <span
               aria-label="select"
@@ -1634,7 +1707,7 @@ Array [
   </div>,
   <br />,
   <div
-    className="ant-card ant-card-bordered css-dev-only-do-not-override-mncuj7"
+    className="ant-card ant-card-bordered css-dev-only-do-not-override-1rwa7y7 css-var-root"
     ref={null}
     style={Object {}}
   >
@@ -1643,10 +1716,15 @@ Array [
       style={Object {}}
     >
       <span
-        className="ant-typography css-dev-only-do-not-override-mncuj7"
+        className="ant-typography css-dev-only-do-not-override-1rwa7y7 css-var-root"
+        onClick={[Function]}
+        onMouseEnter={[Function]}
+        onMouseLeave={[Function]}
         ref={[Function]}
         style={
           Object {
+            "--ant-typography-shimmer-motion-time": undefined,
+            "--ant-typography-shimmer-wait-time": undefined,
             "WebkitLineClamp": undefined,
           }
         }
@@ -1684,15 +1762,18 @@ Array [
         Source and sink traces meet at
          
         <span
-          aria-describedby="test-id"
-          className="ant-typography css-dev-only-do-not-override-mncuj7"
+          className="ant-typography css-dev-only-do-not-override-1rwa7y7 css-var-root"
+          onClick={[Function]}
           onMouseEnter={[Function]}
           onMouseLeave={[Function]}
           onPointerEnter={[Function]}
           onPointerLeave={[Function]}
+          onTouchStart={[Function]}
           ref={[Function]}
           style={
             Object {
+              "--ant-typography-shimmer-motion-time": undefined,
+              "--ant-typography-shimmer-wait-time": undefined,
               "WebkitLineClamp": undefined,
               "wordBreak": "break-all",
             }
@@ -1705,15 +1786,18 @@ Array [
          in 
          
         <span
-          aria-describedby="test-id"
-          className="ant-typography css-dev-only-do-not-override-mncuj7"
+          className="ant-typography css-dev-only-do-not-override-1rwa7y7 css-var-root"
+          onClick={[Function]}
           onMouseEnter={[Function]}
           onMouseLeave={[Function]}
           onPointerEnter={[Function]}
           onPointerLeave={[Function]}
+          onTouchStart={[Function]}
           ref={[Function]}
           style={
             Object {
+              "--ant-typography-shimmer-motion-time": undefined,
+              "--ant-typography-shimmer-wait-time": undefined,
               "WebkitLineClamp": undefined,
               "wordBreak": "break-all",
             }
@@ -1729,22 +1813,20 @@ Array [
         class="source-menu"
       >
         <button
-          aria-describedby="test-id"
-          className="ant-btn css-dev-only-do-not-override-mncuj7 ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+          className="ant-btn css-dev-only-do-not-override-1rwa7y7 css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
           disabled={true}
           onClick={[Function]}
           onMouseEnter={[Function]}
           onMouseLeave={[Function]}
           onPointerEnter={[Function]}
           onPointerLeave={[Function]}
+          onTouchStart={[Function]}
           ref={[Function]}
-          style={Object {}}
           type="button"
         >
           <span
             className="ant-btn-icon"
             ref={null}
-            style={Object {}}
           >
             <span
               aria-label="edit"
@@ -1774,22 +1856,20 @@ Array [
           </span>
         </button>
         <button
-          aria-describedby="test-id"
-          className="ant-btn css-dev-only-do-not-override-mncuj7 ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+          className="ant-btn css-dev-only-do-not-override-1rwa7y7 css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
           disabled={false}
           onClick={[Function]}
           onMouseEnter={[Function]}
           onMouseLeave={[Function]}
           onPointerEnter={[Function]}
           onPointerLeave={[Function]}
+          onTouchStart={[Function]}
           ref={[Function]}
-          style={Object {}}
           type="button"
         >
           <span
             className="ant-btn-icon"
             ref={null}
-            style={Object {}}
           >
             <span
               aria-label="select"
@@ -1831,7 +1911,7 @@ Array [
   </div>,
   <br />,
   <div
-    className="ant-card ant-card-bordered css-dev-only-do-not-override-mncuj7"
+    className="ant-card ant-card-bordered css-dev-only-do-not-override-1rwa7y7 css-var-root"
     ref={null}
     style={Object {}}
   >
@@ -1840,10 +1920,15 @@ Array [
       style={Object {}}
     >
       <span
-        className="ant-typography css-dev-only-do-not-override-mncuj7"
+        className="ant-typography css-dev-only-do-not-override-1rwa7y7 css-var-root"
+        onClick={[Function]}
+        onMouseEnter={[Function]}
+        onMouseLeave={[Function]}
         ref={[Function]}
         style={
           Object {
+            "--ant-typography-shimmer-motion-time": undefined,
+            "--ant-typography-shimmer-wait-time": undefined,
             "WebkitLineClamp": undefined,
           }
         }
@@ -1881,13 +1966,9 @@ Array [
         Data of 
         type 
         <span
-          className="ant-tag ant-tag-green css-dev-only-do-not-override-mncuj7"
+          className="ant-tag ant-tag-filled ant-tag-green css-dev-only-do-not-override-1rwa7y7 css-var-root"
           ref={null}
-          style={
-            Object {
-              "backgroundColor": undefined,
-            }
-          }
+          style={Object {}}
         >
           TestSource
         </span>
@@ -1897,15 +1978,18 @@ Array [
         </i>
          
         <span
-          aria-describedby="test-id"
-          className="ant-typography css-dev-only-do-not-override-mncuj7"
+          className="ant-typography css-dev-only-do-not-override-1rwa7y7 css-var-root"
+          onClick={[Function]}
           onMouseEnter={[Function]}
           onMouseLeave={[Function]}
           onPointerEnter={[Function]}
           onPointerLeave={[Function]}
+          onTouchStart={[Function]}
           ref={[Function]}
           style={
             Object {
+              "--ant-typography-shimmer-motion-time": undefined,
+              "--ant-typography-shimmer-wait-time": undefined,
               "WebkitLineClamp": undefined,
               "wordBreak": "break-all",
             }
@@ -1919,27 +2003,26 @@ Array [
         into sinks of 
         type 
         <span
-          className="ant-tag ant-tag-red css-dev-only-do-not-override-mncuj7"
+          className="ant-tag ant-tag-filled ant-tag-red css-dev-only-do-not-override-1rwa7y7 css-var-root"
           ref={null}
-          style={
-            Object {
-              "backgroundColor": undefined,
-            }
-          }
+          style={Object {}}
         >
           TestSink
         </span>
         in 
         <span
-          aria-describedby="test-id"
-          className="ant-typography css-dev-only-do-not-override-mncuj7"
+          className="ant-typography css-dev-only-do-not-override-1rwa7y7 css-var-root"
+          onClick={[Function]}
           onMouseEnter={[Function]}
           onMouseLeave={[Function]}
           onPointerEnter={[Function]}
           onPointerLeave={[Function]}
+          onTouchStart={[Function]}
           ref={[Function]}
           style={
             Object {
+              "--ant-typography-shimmer-motion-time": undefined,
+              "--ant-typography-shimmer-wait-time": undefined,
               "WebkitLineClamp": undefined,
               "wordBreak": "break-all",
             }
@@ -1952,10 +2035,18 @@ Array [
         .
       </span>
       <div
-        className="ant-divider css-dev-only-do-not-override-mncuj7 ant-divider-horizontal ant-divider-with-text ant-divider-with-text-center ant-divider-plain"
+        className="ant-divider css-dev-only-do-not-override-1rwa7y7 css-var-root ant-divider-horizontal ant-divider-with-text ant-divider-with-text-center ant-divider-plain"
+        ref={
+          Object {
+            "current": null,
+          }
+        }
         role="separator"
         style={Object {}}
       >
+        <div
+          className="ant-divider-rail ant-divider-rail-start"
+        />
         <span
           className="ant-divider-inner-text"
           style={
@@ -1967,27 +2058,28 @@ Array [
         >
           Traces
         </span>
+        <div
+          className="ant-divider-rail ant-divider-rail-end"
+        />
       </div>
       <div
         class="source-menu"
       >
         <button
-          aria-describedby="test-id"
-          className="ant-btn css-dev-only-do-not-override-mncuj7 ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+          className="ant-btn css-dev-only-do-not-override-1rwa7y7 css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
           disabled={true}
           onClick={[Function]}
           onMouseEnter={[Function]}
           onMouseLeave={[Function]}
           onPointerEnter={[Function]}
           onPointerLeave={[Function]}
+          onTouchStart={[Function]}
           ref={[Function]}
-          style={Object {}}
           type="button"
         >
           <span
             className="ant-btn-icon"
             ref={null}
-            style={Object {}}
           >
             <span
               aria-label="edit"
@@ -2017,22 +2109,20 @@ Array [
           </span>
         </button>
         <button
-          aria-describedby="test-id"
-          className="ant-btn css-dev-only-do-not-override-mncuj7 ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+          className="ant-btn css-dev-only-do-not-override-1rwa7y7 css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
           disabled={false}
           onClick={[Function]}
           onMouseEnter={[Function]}
           onMouseLeave={[Function]}
           onPointerEnter={[Function]}
           onPointerLeave={[Function]}
+          onTouchStart={[Function]}
           ref={[Function]}
-          style={Object {}}
           type="button"
         >
           <span
             className="ant-btn-icon"
             ref={null}
-            style={Object {}}
           >
             <span
               aria-label="select"

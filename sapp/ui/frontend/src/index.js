@@ -9,7 +9,6 @@
 
 import React, {useEffect} from 'react';
 import {createRoot} from 'react-dom/client';
-import '@ant-design/v5-patch-for-react-19';
 import {Layout} from 'antd';
 import './index.css';
 import Issues from './Issues';

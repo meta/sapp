@@ -10,13 +10,14 @@
 
 import React, {act} from 'react';
 import TestRenderer from 'react-test-renderer';
+import { render, screen, waitFor } from '@testing-library/react';
 import { MockedProvider } from '@apollo/client/testing/react';
 import Issues, { IssueQuery } from './Issues';
 import { Issue, IssueSkeleton } from './Issue';
 import FilterControls, { filtersQuery } from './Filter';
 
-test("Renders issues and filters", async () => {
-  // Mock window.matchMedia
+beforeEach(() => {
+  window.sessionStorage.clear();
   window.matchMedia = window.matchMedia || function() {
     return {
       matches: false,
@@ -24,6 +25,9 @@ test("Renders issues and filters", async () => {
       removeListener: function() {}
     };
   };
+});
+
+test("Renders issues and filters", async () => {
 
   const mockIssues = {
     edges: [{
@@ -144,4 +148,32 @@ test("Renders issues and filters", async () => {
   expect(instance.findByType(Issue).props.issue.callable).toBe('run.test');
   expect(instance.findByType(FilterControls).props.refetching).toBe(false);
   expect(tree).toMatchSnapshot();
+});
+
+test('shows an error dialog when loading issues fails', async () => {
+  const match = {params: {run_id: '0'}};
+  const mocks = [
+    {
+      request: {
+        query: IssueQuery,
+        variables: variables => variables.run_id === '0' && variables.offset === 0,
+      },
+      maxUsageCount: 2,
+      error: new Error('Unable to load issues'),
+    },
+    {
+      request: {query: filtersQuery},
+      result: {data: {filters: {edges: []}}},
+    },
+  ];
+
+  render(
+    <MockedProvider mocks={mocks} mockLinkDefaultOptions={{delay: 0}}>
+      <Issues match={match} />
+    </MockedProvider>,
+  );
+
+  await waitFor(() => {
+    expect(screen.getByText('Error: Unable to load issues')).toBeVisible();
+  });
 });

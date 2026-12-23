@@ -344,7 +344,7 @@ Parse static analysis output and save to disk:
 (sapp) $ python3 -m sapp.cli analyze taint-output.json
 ```
 
-Install the frontend dependencies using Node.js 22:
+Install the frontend dependencies using Node.js 22.18 or later in the Node.js 22 release line:
 
 ```shell
 (sapp) $ cd sapp/ui/frontend && npm install

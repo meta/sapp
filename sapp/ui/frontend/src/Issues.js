@@ -141,7 +141,7 @@ const Issues = (props: $ReadOnly<{ match: any }>): React$Node => {
   var content = null;
   if (error) {
     content = (
-      <Modal title="Error" visible={true} footer={null}>
+      <Modal title="Error" open footer={null}>
         <p>{error.toString()}</p>
       </Modal>
     );

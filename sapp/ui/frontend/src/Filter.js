@@ -887,7 +887,7 @@ const SaveAndImportFilterModals = (
     <>
       <Modal
         title="Save Filters..."
-        visible={props.saveModalVisible}
+        open={props.saveModalVisible}
         onOk={onSave}
         okText="Save"
         onCancel={props.hideSaveModal}
@@ -902,12 +902,12 @@ const SaveAndImportFilterModals = (
         </Form>
       </Modal>
       <Modal
-        visible={props.importModalVisible}
+        open={props.importModalVisible}
         okText="Import Filters"
         onOk={onImport}
         onCancel={props.hideImportModal}
         zIndex={2000}
-        destroyOnClose={true}>
+        destroyOnHidden>
         <Dragger {...importProps} style={{marginTop: '30px'}}>
           <p className="ant-upload-drag-icon">
             <InboxOutlined />
@@ -1126,7 +1126,7 @@ export const FilterControls = (props: {
         setVisible={setFilterFormVisible}
       />
       <Modal
-        visible={deleteModalVisible}
+        open={deleteModalVisible}
         okText="Delete"
         onOk={onDelete}
         onCancel={() => setDeleteModalVisible(false)}
@@ -1246,7 +1246,7 @@ const Filter = (props: {
     <>
       <div style={{marginBottom: '10px'}}>
         <Popover
-          visible={props.visible}
+          open={props.visible}
           content={content}
           placement="leftTop"
           onClick={() => props.setVisible(!props.visible)}>

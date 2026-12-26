@@ -128,6 +128,7 @@ def start_server(
             f"allowed on a loopback bind, refusing to start on {bind!r}"
         )
 
+    global session
     engine = sqlalchemy.create_engine(
         sqlalchemy.engine.url.URL("sqlite", database=database.dbname),
         echo=False,

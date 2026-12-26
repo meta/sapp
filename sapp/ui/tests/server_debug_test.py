@@ -68,3 +68,29 @@ class ServerDebugGuardTest(TestCase):
             mock_gql.assert_called_once()
             self.assertFalse(mock_gql.call_args.kwargs["graphiql"])
             mock_run.assert_called_once()
+
+    def test_start_server_sets_module_session_for_teardown(self) -> None:
+        db = DB(DBType.MEMORY)
+        orig_session = server.session
+        server.session = None
+        try:
+            with (
+                mock.patch.dict(os.environ, {"SAPP_SERVER_HOST": "localhost"}),
+                mock.patch.object(server.application, "add_url_rule"),
+                mock.patch.object(server.application, "run"),
+                mock.patch.object(server.GraphQLView, "as_view"),
+                mock.patch.object(server.models, "create"),
+                mock.patch.object(server, "scoped_session") as mock_scoped,
+            ):
+                server.start_server(
+                    database=db,
+                    debug=False,
+                    static_resources=None,
+                    source_directory=".",
+                    editor_schema=None,
+                )
+                self.assertIs(server.session, mock_scoped.return_value)
+                server.shutdown_session()
+                mock_scoped.return_value.remove.assert_called_once()
+        finally:
+            server.session = orig_session
